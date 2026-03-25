@@ -1,0 +1,170 @@
+{
+    user_profile_data:{
+        name: string
+        years_of_experience: integer
+        skills: [string]
+        bio: string
+        education:[{
+            start_year:integer
+            end_year:integer
+            description:string
+            school:string
+            degree:string
+            major:string
+            gpa:float
+        }
+         ]
+        certifications:[{
+            name:string
+            title:string
+            description:string
+            date:string
+            issuer:string
+            date:string
+            description:string
+            skills: [string]
+        }]
+
+        experiences: [{
+            start_year:integer
+            end_year:integer
+            description:string
+            company:string
+            projects:[{
+            skills: [string]
+            description: string
+        }]
+    }]
+
+        projects: [{
+            skills: [string]
+            description: string
+            start_year:integer
+            end_year:integer
+    }]},
+
+    web_signals: {
+    identity: {
+        name: string,
+        usernames: [string],
+        linked_profiles: [string]
+    },
+
+    profile_metadata: {
+        profile_age: integer,
+        last_updated: string,
+        location: string
+    },
+    reviews:[
+        {
+        giver:string
+        relationship:"colleauge" | "friend" | "family |"client" | "other"
+        description: string
+        date: string
+            }
+    ]
+
+
+
+    posts: [{
+        platform: string,
+        content: string,
+        timestamp: string,
+        likes: integer,
+        comments: integer,
+        shares: integer
+    }],
+
+    project_activity: [{
+        source: string,
+        title: string,
+        description: string,
+        skills: [string],
+        created_at: string,
+        last_updated: string
+    }],
+
+    contributions: {
+        commits: [{
+            repo: string,
+            message: string,
+            timestamp: string
+        }],
+        pull_requests: [{
+            repo: string,
+            title: string,
+            merged: boolean,
+            timestamp: string
+        }]
+    },
+
+    skill_mentions: [{
+        skill: string,
+        source: string,
+        context: string,
+        timestamp: string
+    }],
+
+    engagement: {
+        followers: integer,
+        following: integer,
+        total_likes: integer,
+        total_comments: integer
+    },
+
+    cross_links: {
+        has_github_linked: boolean,
+        has_website_linked: boolean,
+        has_twitter_linked: boolean
+    }
+    },
+
+    screening_responses: [{
+    question_id: string,
+    question: string,
+    type: string,
+
+    answer: {
+        final_answer: string,
+        selected_option: string,
+        ranking: [string]
+    },
+
+    timing: {
+        response_time: float,
+        time_to_first_keystroke: float,
+        idle_time: float
+    },
+
+    typing: {
+        typing_speed: float,
+        keystrokes: integer,
+        backspace_count: integer,
+        pauses: integer
+    },
+
+    revisions: [{
+        timestamp: float,
+        change_type: string,
+        content_snapshot: string
+    }],
+
+    input_method: {
+        pasted: boolean,
+        paste_length: integer,
+        auto_complete_used: boolean
+    },
+
+    context: {
+        question_difficulty: string,
+        topic: string,
+        expected_skills: [string]
+    },
+
+    session_metadata: {
+        session_id: string,
+        question_order: integer
+    }
+    }]
+
+}

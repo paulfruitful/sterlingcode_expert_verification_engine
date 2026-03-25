@@ -1,0 +1,3039 @@
+[
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Elena Vance",
+"profession_label": "Marine Spatial Planner",
+"years_of_experience": 11,
+"skills": [
+"ArcGIS Pro",
+"Benthic Habitat Mapping",
+"Python (Pandas/GDAL)",
+"Offshore Wind Impact Assessment"
+],
+"bio": "Specialist in coastal resilience and subsea ecological modeling with a focus on sustainable infrastructure development in the North Sea.",
+"education": [
+{
+"start_year": 2009,
+"end_year": 2013,
+"school": "University of Southampton",
+"degree": "B.Sc.",
+"major": "Oceanography",
+"gpa": 3.85
+},
+{
+"start_year": 2013,
+"end_year": 2018,
+"school": "Oregon State University",
+"degree": "Ph.D.",
+"major": "Marine Resource Management",
+"gpa": 3.92
+}
+],
+"certifications": [
+{
+"name": "GISP Certification",
+"issuer": "GIS Certification Institute",
+"date": "2019-05-12",
+"skills": [
+"Spatial Analysis"
+]
+}
+],
+"experiences": [
+{
+"start_year": 2018,
+"end_year": 2021,
+"company": "BlueOcean Consulting",
+"description": "Led environmental impact assessments for four major offshore wind farm proposals."
+},
+{
+"start_year": 2021,
+"end_year": 2024,
+"company": "Coastal Research Institute",
+"description": "Senior Researcher managing a team of six analysts focused on benthic carbon sequestration."
+}
+],
+"projects": [
+{
+"start_year": 2022,
+"end_year": 2023,
+"description": "Developed a predictive model for kelp forest migration under varying RCP climate scenarios.",
+"skills": [
+"R",
+"Predictive Modeling"
+]
+}
+]
+},
+"web_signals": {
+"identity": {
+"name": "Elena Vance",
+"linked_profiles": [
+"linkedin.com/in/evance-marine",
+"researchgate.net/profile/Elena_Vance"
+]
+},
+"profile_metadata": {
+"last_updated": "2024-02-15",
+"location": "Brighton, UK"
+},
+"posts": [
+{
+"platform": "LinkedIn",
+"content": "Excited to share our latest paper on seagrass restoration metrics!",
+"likes": 142
+}
+],
+"contributions": {
+"commits": [
+{
+"repo": "spatial-tools-v3",
+"timestamp": "2024-01-10"
+}
+]
+},
+"engagement": {
+"total_likes": 850
+}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {
+"final_answer": "Integrating disparate multibeam sonar datasets from three different contractors proved difficult due to varying calibration offsets. We eventually standardized the vertical datum using a custom Python script to ensure bathymetric consistency across the study area."
+},
+"timing": {
+"response_time": 145.2,
+"idle_time": 12.4
+},
+"typing": {
+"typing_speed": 52.4,
+"keystrokes": 284,
+"backspace_count": 14
+},
+"input_method": {
+"pasted": false,
+"paste_length": 0
+}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Marcus Thorne",
+"profession_label": "Quantitative Risk Analyst",
+"years_of_experience": 7,
+"skills": [
+"Stochastic Calculus",
+"Monte Carlo Simulations",
+"C++",
+"Deep Learning"
+],
+"bio": "Expert in high-frequency trading volatility arbitrage and Bayesian risk modeling for global equity markets.",
+"education": [
+{
+"start_year": 2014,
+"end_year": 2018,
+"school": "Massachusetts Institute of Technology",
+"degree": "B.S.",
+"major": "Mathematics",
+"gpa": 4.0
+}
+],
+"certifications": [
+{
+"name": "FRM",
+"issuer": "GARP",
+"date": "2019-11-20",
+"skills": [
+"Risk Management"
+]
+}
+],
+"experiences": [
+{
+"start_year": 2018,
+"end_year": 2022,
+"company": "Apex Capital Group",
+"description": "Developed low-latency execution algorithms for mid-cap volatility spreads."
+},
+{
+"start_year": 2020,
+"end_year": 2024,
+"company": "Summit Quant Lab",
+"description": "Lead Quant managing $500M AUM portfolio leveraging neural networks for predictive hedging."
+}
+],
+"projects": [
+{
+"start_year": 2021,
+"end_year": 2024,
+"description": "Automated pipeline for processing unstructured news data into alpha signals.",
+"skills": [
+"NLP",
+"Python"
+]
+}
+]
+},
+"web_signals": {
+"identity": {
+"name": "Marcus Thorne",
+"linked_profiles": [
+"github.com/mthorne-quant"
+]
+},
+"profile_metadata": {
+"last_updated": "2024-03-01",
+"location": "New York, NY"
+},
+"posts": [],
+"contributions": {
+"commits": []
+},
+"engagement": {
+"total_likes": 0
+}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {
+"final_answer": "In optimizing our HFT engine, I encountered a race condition within the lock-free queue implementation that caused sporadic 15ms spikes in tail latency. I resolved this by re-architecting the memory barriers and implementing a localized circular buffer to minimize cache misses across NUMA nodes."
+},
+"timing": {
+"response_time": 4.2,
+"idle_time": 1.1
+},
+"typing": {
+"typing_speed": 415.0,
+"keystrokes": 312,
+"backspace_count": 0
+},
+"input_method": {
+"pasted": true,
+"paste_length": 312
+}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Ananya Kulkarni",
+"profession_label": "Agricultural IoT Architect",
+"years_of_experience": 8,
+"skills": [
+"LoRaWAN",
+"Embedded C",
+"Edge Computing",
+"Precision Agriculture"
+],
+"bio": "Hardware-focused engineer designing low-power sensor networks for soil moisture and pest tracking in semi-arid environments.",
+"education": [
+{
+"start_year": 2012,
+"end_year": 2016,
+"school": "Indian Institute of Technology, Bombay",
+"degree": "B.Tech",
+"major": "Electrical Engineering",
+"gpa": 9.1
+}
+],
+"certifications": [
+{
+"name": "Certified IoT Professional",
+"issuer": "IEEE",
+"date": "2018-08-15",
+"skills": [
+"IoT Security"
+]
+}
+],
+"experiences": [
+{
+"start_year": 2016,
+"end_year": 2020,
+"company": "AgroSmart Systems",
+"description": "Deployment lead for rural mesh networks across 500+ hectares of vineyard."
+},
+{
+"start_year": 2020,
+"end_year": 2024,
+"company": "TerraSense Solutions",
+"description": "Architecting the next generation of solar-powered edge gateways for real-time irrigation control."
+}
+],
+"projects": [
+{
+"start_year": 2019,
+"end_year": 2019,
+"description": "Open-source drone-based multispectral imaging kit for small-scale farmers.",
+"skills": [
+"Hardware",
+"OpenCV"
+]
+}
+]
+},
+"web_signals": {
+"identity": {
+"name": "Ananya Kulkarni",
+"linked_profiles": [
+"linkedin.com/in/ananya-k-iot",
+"github.com/akulkarni-dev"
+]
+},
+"profile_metadata": {
+"last_updated": "2024-01-20",
+"location": "Pune, India"
+},
+"posts": [
+{
+"platform": "Twitter",
+"content": "Battery life on our new LoRa nodes hit the 3-year mark today! Testing pays off.",
+"likes": 210
+}
+],
+"contributions": {
+"commits": [
+{
+"repo": "lora-gateway-firmware",
+"timestamp": "2024-02-28"
+}
+]
+},
+"engagement": {
+"total_likes": 1200
+}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {
+"final_answer": "We faced massive packet loss in our LoRaWAN mesh because of dense mango canopy attenuation during the monsoon season. I had to redesign the node placement strategy and implement a dynamic spreading factor adjustment algorithm to maintain the 98% uptime requirement."
+},
+"timing": {
+"response_time": 162.8,
+"idle_time": 9.5
+},
+"typing": {
+"typing_speed": 61.2,
+"keystrokes": 268,
+"backspace_count": 9
+},
+"input_method": {
+"pasted": false,
+"paste_length": 0
+}
+}
+]
+},
+
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Soren Bjornson",
+"profession_label": "Senior Site Reliability Engineer",
+"years_of_experience": 12,
+"skills": ["Kubernetes", "Prometheus", "Golang", "eBPF"],
+"bio": "Specializing in observability stacks and kernel-level performance tuning for distributed systems.",
+"education": [{"start_year": 2008, "end_year": 2012, "school": "University of Oslo", "degree": "M.Sc.", "major": "Computer Science", "gpa": 3.9}],
+"certifications": [{"name": "CKA", "issuer": "CNCF", "date": "2020-05-15", "skills": ["Kubernetes"]}],
+"experiences": [
+{"start_year": 2012, "end_year": 2019, "company": "Viking Data Systems", "description": "Managed fleet of 5000+ nodes."},
+{"start_year": 2017, "end_year": 2024, "company": "Nebula Cloud", "description": "Overlapping role managing global ingress traffic."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Custom eBPF profiler for low-latency trading.", "skills": ["C", "Linux Kernel"]}]
+},
+"web_signals": {
+"identity": {"name": "Soren Bjornson", "linked_profiles": ["github.com/sbjornson"]},
+"profile_metadata": {"last_updated": "2024-01-10", "location": "Oslo, Norway"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I once diagnosed a silent data corruption issue in a distributed database cluster that was caused by a specific microcode bug in the CPU's memory controller. I utilized systemtap and custom eBPF probes to trace the corruption to the page cache and implemented a checksum-validated read-repair protocol at the application level while the hardware was being replaced across three data centers."},
+"timing": {"response_time": 2.1, "idle_time": 0.8},
+"typing": {"typing_speed": 485.5, "keystrokes": 385, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 385}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Isabel Arriaga",
+"profession_label": "Supply Chain Resilience Analyst",
+"years_of_experience": 6,
+"skills": ["SAP IBP", "Python", "Tableau", "Risk Modeling"],
+"bio": "Optimizing logistical pathways for perishable goods with a focus on Latin American trade corridors.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "Tecnológico de Monterrey", "degree": "B.S.", "major": "Industrial Engineering", "gpa": 3.7}],
+"certifications": [{"name": "CSCP", "issuer": "ASCM", "date": "2019-11-20", "skills": ["Supply Chain"]}],
+"experiences": [
+{"start_year": 2018, "end_year": 2021, "company": "FrutaLogistics", "description": "Reduced lead times by 15% through route optimization."},
+{"start_year": 2021, "end_year": 2024, "company": "Global Port Solutions", "description": "Managing real-time disruption monitoring for 12 shipping lanes."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Hurricane impact simulation for Gulf Coast ports.", "skills": ["Simulation", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Isabel Arriaga", "linked_profiles": ["linkedin.com/in/iarriaga-supply"]},
+"profile_metadata": {"last_updated": "2024-02-28", "location": "Mexico City, MX"},
+"posts": [{"platform": "LinkedIn", "content": "The impact of port congestion on local inflation is often underestimated.", "likes": 56}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 120}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "A major challenge was the sudden closure of a key rail link due to flooding. I had to quickly rebuild our predictive delivery model to account for truck capacity constraints that weren't originally in the dataset, which involved manually cleaning several weeks of fragmented telemetry data."},
+"timing": {"response_time": 182.4, "idle_time": 14.2},
+"typing": {"typing_speed": 58.2, "keystrokes": 245, "backspace_count": 11},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dr. Aris Thorne",
+"profession_label": "Quantum Cryptography Researcher",
+"years_of_experience": 15,
+"skills": ["Qiskit", "Post-Quantum Cryptography", "C++", "Number Theory"],
+"bio": "Leading research into lattice-based signatures and multi-party quantum computation protocols.",
+"education": [{"start_year": 2005, "end_year": 2014, "school": "ETH Zurich", "degree": "Ph.D.", "major": "Physics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2014, "end_year": 2020, "company": "Zurich Quantum Labs", "description": "Developed photonic qubit interconnects."},
+{"start_year": 2018, "end_year": 2024, "company": "CyberShield Quantum", "description": "Overlapping role developing NIST-standard algorithms."}
+],
+"projects": [{"start_year": 2020, "end_year": 2024, "description": "Lattice-based encryption for mobile edge devices.", "skills": ["Cryptography"]}]
+},
+"web_signals": {
+"identity": {"name": "Aris Thorne", "linked_profiles": ["arxiv.org/auth/thorne_a"]},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Zurich, CH"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I spearheaded the mitigation of side-channel attacks on Kyber implementations by developing a novel masking technique that reduced computational overhead by 40% while maintaining provable security. This required a deep dive into the underlying algebraic structures to ensure the transformation didn't introduce new vulnerabilities into the lattice reduction steps."},
+"timing": {"response_time": 3.5, "idle_time": 1.2},
+"typing": {"typing_speed": 512.0, "keystrokes": 342, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 342}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Kenji Tanaka",
+"profession_label": "Autonomous Vehicle Perception Engineer",
+"years_of_experience": 5,
+"skills": ["PyTorch", "LiDAR Fusion", "CUDA", "C++"],
+"bio": "Building robust computer vision pipelines for adverse weather navigation in urban environments.",
+"education": [{"start_year": 2015, "end_year": 2019, "school": "University of Tokyo", "degree": "B.Eng.", "major": "Robotics", "gpa": 3.8}],
+"certifications": [],
+"experiences": [
+{"start_year": 2019, "end_year": 2021, "company": "RoadVision AI", "description": "Implemented real-time object detection for heavy rain scenarios."},
+{"start_year": 2021, "end_year": 2024, "company": "DriveFlow Autonomy", "description": "Senior Engineer for sensor fusion team."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Synthetic data generation for rare pedestrian edge cases.", "skills": ["GANs", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Kenji Tanaka", "linked_profiles": ["github.com/ktanaka-robotics"]},
+"profile_metadata": {"last_updated": "2024-02-12", "location": "Tokyo, JP"},
+"posts": [{"platform": "Twitter", "content": "Finally got the latency under 15ms for the point cloud transformer!", "likes": 312}],
+"contributions": {"commits": [{"repo": "perception-eval-tool", "timestamp": "2024-02-15"}]},
+"engagement": {"total_likes": 1450}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Handling ghost reflections from wet surfaces in LiDAR data was tough. I had to develop a filtering heuristic based on intensity and multi-return analysis to prevent the car from braking unnecessarily at puddles, which took a lot of road testing and manual labeling."},
+"timing": {"response_time": 210.5, "idle_time": 8.9},
+"typing": {"typing_speed": 48.7, "keystrokes": 282, "backspace_count": 18},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Sarah Jenkins",
+"profession_label": "Senior Bioinformatics Scientist",
+"years_of_experience": 9,
+"skills": ["Next-Gen Sequencing", "R", "AWS Batch", "Docker"],
+"bio": "Accelerating drug discovery through large-scale genomic data integration and variant calling pipelines.",
+"education": [{"start_year": 2011, "end_year": 2015, "school": "Johns Hopkins University", "degree": "B.S.", "major": "Molecular Biology", "gpa": 3.95}],
+"certifications": [{"name": "AWS Solutions Architect", "issuer": "Amazon", "date": "2021-06-10", "skills": ["Cloud"]}],
+"experiences": [
+{"start_year": 2015, "end_year": 2020, "company": "Genomic Health", "description": "Processed 10,000+ patient samples for oncology studies."},
+{"start_year": 2018, "end_year": 2024, "company": "BioStream Research", "description": "Overlapping role directing pipeline automation."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Serverless pipeline for rapid pathogen sequencing.", "skills": ["Nextflow"]}]
+},
+"web_signals": {
+"identity": {"name": "Sarah Jenkins", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Baltimore, MD"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I architected a cloud-native variant calling pipeline that utilized distributed spot instances to reduce costs by 80% while maintaining a 99.9% success rate for high-depth whole genome sequencing. The primary challenge was managing data locality and I/O bottlenecks during the alignment phase, which I resolved by implementing a localized sharding strategy."},
+"timing": {"response_time": 2.8, "idle_time": 1.1},
+"typing": {"typing_speed": 620.0, "keystrokes": 320, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 320}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Liam O'Connor",
+"profession_label": "Geotechnical Earthquake Engineer",
+"years_of_experience": 10,
+"skills": ["PLAXIS", "Seismic Hazard Analysis", "MATLAB", "Finite Element Method"],
+"bio": "Expert in soil-structure interaction and liquefaction mitigation for critical infrastructure.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "University of Canterbury", "degree": "B.E.", "major": "Civil Engineering", "gpa": 3.8}],
+"certifications": [{"name": "CPEng", "issuer": "Engineering New Zealand", "date": "2019-04-12", "skills": ["Seismic Design"]}],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "QuakeTech Engineering", "description": "Designed foundation systems for high-rise buildings in seismic zones."},
+{"start_year": 2019, "end_year": 2024, "company": "Global GeoConsultants", "description": "Lead engineer for bridge abutment seismic retrofits."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Developing site-specific response spectra for reclaimed land projects.", "skills": ["Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Liam O'Connor", "linked_profiles": ["linkedin.com/in/loconnor-geo"]},
+"profile_metadata": {"last_updated": "2023-11-15", "location": "Christchurch, NZ"},
+"posts": [{"platform": "LinkedIn", "content": "Recent data from the Seddon events shows interesting trends in deep soil amplification.", "likes": 88}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 420}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In a project near Wellington, the variable silt content made liquefaction triggering analysis very inconsistent between CPT and SPT methods. I had to lead a site-specific cyclic triaxial testing program to develop a custom calibration for the finite element model, which ultimately changed the ground improvement design significantly."},
+"timing": {"response_time": 195.4, "idle_time": 12.8},
+"typing": {"typing_speed": 42.1, "keystrokes": 294, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Ming Chen",
+"profession_label": "High-Frequency Trading C++ Developer",
+"years_of_experience": 7,
+"skills": ["Ultra-Low Latency", "AVX-512", "FPGA Interfacing", "Zero-Copy Architectures"],
+"bio": "Performance engineer dedicated to squeezing nanoseconds out of trade execution engines.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "Tsinghua University", "degree": "B.Sc.", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2021, "company": "SwiftTrade Capital", "description": "Optimized order book processing to sub-microsecond latency."},
+{"start_year": 2020, "end_year": 2024, "company": "Hyperion Quants", "description": "Overlapping role rewriting matching engine core."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "User-space network stack for solarflare cards.", "skills": ["C++", "Kernel Bypass"]}]
+},
+"web_signals": {
+"identity": {"name": "Ming Chen", "linked_profiles": ["github.com/mchen-cpp-fast"]},
+"profile_metadata": {"last_updated": "2024-03-02", "location": "Shanghai, CN"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "The most complex issue was a non-deterministic L3 cache thrashing occurring only under specific market volatility bursts. I resolved this by redesigning the data structures to fit within cache lines and using hardware performance counters to verify the elimination of false sharing across multi-core processor architectures."},
+"timing": {"response_time": 1.9, "idle_time": 0.5},
+"typing": {"typing_speed": 820.5, "keystrokes": 315, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 315}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Amara Okafor",
+"profession_label": "Public Health Epidemiologist",
+"years_of_experience": 13,
+"skills": ["STATA", "GIS", "Infectious Disease Modeling", "Python"],
+"bio": "Analyzing spatial patterns of vector-borne diseases to inform regional intervention strategies.",
+"education": [
+{"start_year": 2007, "end_year": 2011, "school": "University of Ibadan", "degree": "B.Sc.", "major": "Public Health", "gpa": 3.9},
+{"start_year": 2012, "end_year": 2016, "school": "London School of Hygiene & Tropical Medicine", "degree": "Ph.D.", "major": "Epidemiology", "gpa": 4.0}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "African CDC", "description": "Led data surveillance teams during regional outbreaks."},
+{"start_year": 2020, "end_year": 2024, "company": "HealthData Analytics", "description": "Principal Scientist for predictive health modeling."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Mapping Malaria resistance markers using satellite imagery.", "skills": ["Spatial Analysis"]}]
+},
+"web_signals": {
+"identity": {"name": "Amara Okafor", "linked_profiles": ["researchgate.net/profile/Amara_Okafor"]},
+"profile_metadata": {"last_updated": "2024-02-05", "location": "Abuja, NG"},
+"posts": [{"platform": "LinkedIn", "content": "The intersection of climate change and mosquito habitat expansion is critical.", "likes": 340}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1200}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "The lack of consistent reporting from rural clinics created massive gaps in our time-series models. I had to implement a Bayesian imputation method to estimate missing values based on climate proxies and historical trends, which was a huge lift statistically and required validating against manual field surveys."},
+"timing": {"response_time": 175.2, "idle_time": 11.4},
+"typing": {"typing_speed": 55.4, "keystrokes": 298, "backspace_count": 8},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Jackson Reed",
+"profession_label": "Cloud Security Architect",
+"years_of_experience": 8,
+"skills": ["Terraform", "Identity Management", "Penetration Testing", "Go"],
+"bio": "Securing multi-cloud environments through automated policy enforcement and zero-trust architectures.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "Arizona State University", "degree": "B.S.", "major": "Cybersecurity", "gpa": 3.8}],
+"certifications": [{"name": "CISSP", "issuer": "ISC2", "date": "2019-09-12", "skills": ["Security"]}],
+"experiences": [
+{"start_year": 2016, "end_year": 2021, "company": "SecureNet Corp", "description": "Implemented IAM for 50k users."},
+{"start_year": 2019, "end_year": 2024, "company": "CloudArmor Tech", "description": "Overlapping role leading DevSecOps team."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Automated remediation of S3 bucket misconfigurations.", "skills": ["AWS", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Jackson Reed", "linked_profiles": ["linkedin.com/in/jreed-sec"]},
+"profile_metadata": {"last_updated": "2024-01-15", "location": "Phoenix, AZ"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I automated the migration of 400+ legacy applications to a zero-trust architecture by developing a custom OPA-based policy engine that evaluated access requests in real-time. The main hurdle was mapping thousands of undocumented service dependencies without causing downtime in our production environment during the transition phase."},
+"timing": {"response_time": 3.1, "idle_time": 0.9},
+"typing": {"typing_speed": 550.8, "keystrokes": 332, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 332}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Elena Rossi",
+"profession_label": "Industrial Automation Engineer",
+"years_of_experience": 9,
+"skills": ["PLC Programming", "SCADA", "Computer Vision", "Fanuc Robotics"],
+"bio": "Designing smart factory solutions for automotive parts manufacturing with integrated quality control systems.",
+"education": [{"start_year": 2011, "end_year": 2015, "school": "Politecnico di Milano", "degree": "B.Sc.", "major": "Mechanical Engineering", "gpa": 3.75}],
+"certifications": [],
+"experiences": [
+{"start_year": 2015, "end_year": 2019, "company": "AutoMech Systems", "description": "Designed assembly line controllers for Tier 1 suppliers."},
+{"start_year": 2019, "end_year": 2024, "company": "Precision Robotics", "description": "Senior Systems Engineer for robotic bin picking projects."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "AI-driven weld inspection system using high-speed cameras.", "skills": ["Python", "OpenCV"]}]
+},
+"web_signals": {
+"identity": {"name": "Elena Rossi", "linked_profiles": ["linkedin.com/in/erossi-robotics"]},
+"profile_metadata": {"last_updated": "2024-01-20", "location": "Turin, IT"},
+"posts": [{"platform": "LinkedIn", "content": "OPC UA Pub/Sub is changing the game for field-level communication.", "likes": 125}],
+"contributions": {"commits": [{"repo": "plc-communication-lib", "timestamp": "2023-11-10"}]},
+"engagement": {"total_likes": 670}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Integrating a legacy Siemens S7-300 controller with a modern cloud-based analytics platform was difficult because of the strict cycle time requirements. I had to write a custom data aggregator in C++ on an edge gateway to buffer the data without impacting the PLC's scan time for the safety logic."},
+"timing": {"response_time": 205.1, "idle_time": 10.5},
+"typing": {"typing_speed": 52.3, "keystrokes": 310, "backspace_count": 12},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Tobias Vogel",
+"profession_label": "Senior Avionics Software Engineer",
+"years_of_experience": 11,
+"skills": ["Ada", "DO-178C", "RTOS", "Simulink"],
+"bio": "Specialist in safety-critical flight control software and deterministic embedded systems.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "TU Munich", "degree": "M.Eng.", "major": "Aerospace Engineering", "gpa": 3.9}],
+"certifications": [],
+"experiences": [
+{"start_year": 2013, "end_year": 2019, "company": "Airbus Defense", "description": "Developed flight guidance algorithms."},
+{"start_year": 2017, "end_year": 2024, "company": "SkyGuide Systems", "description": "Overlapping role for autonomous drone navigation."}
+],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Formal verification of multicore scheduling for avionics.", "skills": ["Formal Methods"]}]
+},
+"web_signals": {
+"identity": {"name": "Tobias Vogel", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Munich, DE"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I engineered a fault-tolerant communication protocol for a dual-redundant flight control computer, ensuring 10^-9 probability of catastrophic failure. The most significant challenge was guaranteeing bounded latency for inter-process communication in a multi-core environment while adhering to strict DO-178C Level A certification requirements and timing analysis."},
+"timing": {"response_time": 3.8, "idle_time": 1.4},
+"typing": {"typing_speed": 490.2, "keystrokes": 350, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 350}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Nadia Al-Farsi",
+"profession_label": "Renewable Energy Grid Consultant",
+"years_of_experience": 8,
+"skills": ["PowerWorld", "ETAP", "Python", "Battery Energy Storage"],
+"bio": "Facilitating the integration of solar and wind assets into aging grid infrastructures with a focus on stability.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "American University of Beirut", "degree": "B.E.", "major": "Electrical Engineering", "gpa": 3.85}],
+"certifications": [{"name": "PE License", "issuer": "NCEES", "date": "2020-02-15", "skills": ["Power Systems"]}],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "Levant Power Systems", "description": "Conducted load flow and short circuit studies for utility-scale solar."},
+{"start_year": 2020, "end_year": 2024, "company": "EcoGrid Consulting", "description": "Senior Consultant for microgrid feasibility studies."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Optimization of hybrid BESS/Wind systems in remote regions.", "skills": ["MATLAB"]}]
+},
+"web_signals": {
+"identity": {"name": "Nadia Al-Farsi", "linked_profiles": ["linkedin.com/in/nadia-alfarsi-energy"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Dubai, UAE"},
+"posts": [{"platform": "LinkedIn", "content": "Grid inertia challenges are becoming the primary bottleneck for 100% RE targets.", "likes": 195}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 840}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Predicting the transient stability of a microgrid during a sudden cloud-cover event was difficult because the local inverter models provided by the manufacturer were inadequate. I had to build a custom dynamic model in Python that simulated the fast-frequency response of the battery storage system to keep the grid from tripping."},
+"timing": {"response_time": 155.8, "idle_time": 11.2},
+"typing": {"typing_speed": 54.1, "keystrokes": 322, "backspace_count": 15},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Rohan Gupta",
+"profession_label": "NLP Architect",
+"years_of_experience": 6,
+"skills": ["Transformers", "PyTorch", "Rust", "Vector Databases"],
+"bio": "Optimizing large language model inference and developing RAG systems for enterprise search.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "IIT Delhi", "degree": "B.Tech", "major": "Computer Science", "gpa": 3.9}],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "TextFlow AI", "description": "Built distributed training pipelines for 7B parameter models."},
+{"start_year": 2021, "end_year": 2024, "company": "Semantic Search Labs", "description": "Overlapping role developing proprietary embedding models."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Custom CUDA kernels for accelerated attention mechanisms.", "skills": ["C++", "CUDA"]}]
+},
+"web_signals": {
+"identity": {"name": "Rohan Gupta", "linked_profiles": ["github.com/rgupta-nlp"]},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Bangalore, IN"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I optimized the inference throughput of a multi-modal transformer model by 300% by implementing a custom KV-cache management system and kernel fusion techniques in Triton. The primary technical challenge was maintaining precision during quantization while mitigating the impact of outlier activations in the feed-forward layers of the network architecture."},
+"timing": {"response_time": 2.5, "idle_time": 0.6},
+"typing": {"typing_speed": 780.0, "keystrokes": 345, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 345}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Claire Beaumont",
+"profession_label": "Senior Hydrological Modeler",
+"years_of_experience": 14,
+"skills": ["MIKE Urban", "HEC-RAS", "QGIS", "Statistical Hydrology"],
+"bio": "Designing flood mitigation strategies and urban drainage systems for resilient coastal cities.",
+"education": [
+{"start_year": 2006, "end_year": 2010, "school": "Université Grenoble Alpes", "degree": "B.Sc.", "major": "Earth Sciences", "gpa": 3.8},
+{"start_year": 2010, "end_year": 2012, "school": "Delft University of Technology", "degree": "M.Sc.", "major": "Water Management", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2012, "end_year": 2018, "company": "EuroWater Consultants", "description": "Lead modeler for flood risk mapping in Northern France."},
+{"start_year": 2018, "end_year": 2024, "company": "AquaResilient Engineering", "description": "Managing the urban climate adaptation team."}
+],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Nature-based solutions for storm surge protection in Marseille.", "skills": ["GIS", "Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Claire Beaumont", "linked_profiles": ["linkedin.com/in/cbeaumont-water"]},
+"profile_metadata": {"last_updated": "2024-01-05", "location": "Lyon, FR"},
+"posts": [{"platform": "Twitter", "content": "New data shows urban heat islands significantly affect local rainfall intensity.", "likes": 55}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 320}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Calibrating a 2D hydraulic model for a city with very old, undocumented drainage networks was incredibly frustrating. I had to use historical flood marks and community-sourced photos to back-calculate the effective roughness coefficients and pipe capacities, which involved a lot of iterative trial and error."},
+"timing": {"response_time": 168.9, "idle_time": 13.5},
+"typing": {"typing_speed": 44.5, "keystrokes": 305, "backspace_count": 10},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Marcus Vane",
+"profession_label": "Full-Stack Security Engineer",
+"years_of_experience": 7,
+"skills": ["Next.js", "PostgreSQL", "OAuth2", "Rust"],
+"bio": "Building secure-by-default web applications and automated vulnerability scanning tools.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "University of Waterloo", "degree": "B.S.", "major": "Software Engineering", "gpa": 3.8}],
+"certifications": [{"name": "OSCP", "issuer": "OffSec", "date": "2020-05-10", "skills": ["Pentesting"]}],
+"experiences": [
+{"start_year": 2017, "end_year": 2022, "company": "DevSafe Inc", "description": "Led security audits for high-traffic SaaS apps."},
+{"start_year": 2020, "end_year": 2024, "company": "Nexus Web Systems", "description": "Overlapping role managing identity services."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Static analysis tool for finding SQL injection in ORM layers.", "skills": ["Rust"]}]
+},
+"web_signals": {
+"identity": {"name": "Marcus Vane", "linked_profiles": ["github.com/mvane-sec"]},
+"profile_metadata": {"last_updated": "2024-03-02", "location": "Toronto, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I architected a secure authentication gateway that handled 100k requests per second using a customized JWT validation layer written in Rust. The primary hurdle was preventing timing attacks on the token verification process while maintaining low latency, which I solved by implementing a constant-time comparison algorithm and optimizing the cryptographic primitive execution paths."},
+"timing": {"response_time": 2.2, "idle_time": 0.7},
+"typing": {"typing_speed": 640.0, "keystrokes": 360, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 360}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Sofia Mendez",
+"profession_label": "Precision Viticulture Specialist",
+"years_of_experience": 9,
+"skills": ["NDVI Mapping", "IoT Sensors", "R", "Drip Irrigation Optimization"],
+"bio": "Applying hyperspectral imaging and sensor fusion to improve grape quality and water efficiency in vineyards.",
+"education": [
+{"start_year": 2011, "end_year": 2015, "school": "UC Davis", "degree": "B.Sc.", "major": "Viticulture", "gpa": 3.9},
+{"start_year": 2015, "end_year": 2018, "school": "University of Adelaide", "degree": "M.Sc.", "major": "Agricultural Science", "gpa": 3.8}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2021, "company": "Napa Valley Tech", "description": "Deployed wireless soil moisture networks for 20+ clients."},
+{"start_year": 2021, "end_year": 2024, "company": "VinoData Solutions", "description": "Lead agronomist for spatial yield prediction team."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Early detection of powdery mildew using drone imagery.", "skills": ["Computer Vision"]}]
+},
+"web_signals": {
+"identity": {"name": "Sofia Mendez", "linked_profiles": ["linkedin.com/in/smendez-grapes"]},
+"profile_metadata": {"last_updated": "2023-12-10", "location": "Adelaide, AU"},
+"posts": [{"platform": "LinkedIn", "content": "Water stress management is key as we face hotter summers in the Barossa.", "likes": 210}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 980}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Correlation between NDVI values and actual fruit quality was inconsistent due to soil color interference. I had to develop a soil-adjusted vegetation index (SAVI) specifically tuned for our vineyard's limestone-rich terrain, which required taking hundreds of manual leaf water potential measurements for ground-truthing."},
+"timing": {"response_time": 188.4, "idle_time": 15.2},
+"typing": {"typing_speed": 46.8, "keystrokes": 312, "backspace_count": 13},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Erik Lindgren",
+"profession_label": "Senior Forensics Specialist",
+"years_of_experience": 13,
+"skills": ["EnCase", "Volatility Framework", "Malware Analysis", "Python"],
+"bio": "Expert in memory forensics and incident response for financial institutions.",
+"education": [{"start_year": 2007, "end_year": 2011, "school": "KTH Royal Institute of Technology", "degree": "B.Sc.", "major": "Computer Science", "gpa": 3.7}],
+"certifications": [{"name": "GCFE", "issuer": "SANS", "date": "2015-08-20", "skills": ["Forensics"]}],
+"experiences": [
+{"start_year": 2011, "end_year": 2018, "company": "Nordic Security Lab", "description": "Investigated major bank breaches."},
+{"start_year": 2016, "end_year": 2024, "company": "Global Cyber Response", "description": "Overlapping role as Technical Lead for DFIR."}
+],
+"projects": [{"start_year": 2019, "end_year": 2021, "description": "Automated memory imaging tool for hyper-v environments.", "skills": ["C++"]}]
+},
+"web_signals": {
+"identity": {"name": "Erik Lindgren", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Stockholm, SE"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a custom plugin for the Volatility framework to analyze a novel rootkit that utilized CPU virtualization extensions to hide its presence from the host operating system. The hurdle involved reverse-engineering the hypervisor-level hooks to reconstruct the true state of the kernel's process list and memory mapping without triggering the malware's anti-forensic self-destruct mechanisms."},
+"timing": {"response_time": 2.9, "idle_time": 0.8},
+"typing": {"typing_speed": 720.5, "keystrokes": 395, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 395}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Siddharth Verma",
+"profession_label": "Satellite Systems Thermal Engineer",
+"years_of_experience": 7,
+"skills": ["Thermal Desktop", "ANSYS", "Python", "Spacecraft Design"],
+"bio": "Managing heat dissipation and thermal protection systems for LEO nanosatellites.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "IIT Madras", "degree": "B.Tech", "major": "Aerospace Engineering", "gpa": 9.2}],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2021, "company": "SkyOrbit Dynamics", "description": "Designed thermal blankets for smallsat constellations."},
+{"start_year": 2021, "end_year": 2024, "company": "AstroSystems India", "description": "Lead thermal analyst for interplanetary probe concept."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Passive cooling system for high-power radar satellites.", "skills": ["Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Siddharth Verma", "linked_profiles": ["linkedin.com/in/sverma-space"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Bengaluru, IN"},
+"posts": [{"platform": "LinkedIn", "content": "Thermal management is the silent killer of SmallSat missions.", "likes": 412}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1100}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "The battery pack on our 6U CubeSat was overheating during peak communication windows. I had to redesign the internal chassis as a structural heat sink and re-run over 50 thermal vacuum test simulations to ensure the temperatures stayed within the safe discharge range during sun-lit periods."},
+"timing": {"response_time": 215.6, "idle_time": 16.5},
+"typing": {"typing_speed": 40.2, "keystrokes": 288, "backspace_count": 21},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Lucia Moretti",
+"profession_label": "Senior Quantitative Strategist",
+"years_of_experience": 10,
+"skills": ["KDB+/Q", "Machine Learning", "Bayesian Statistics", "C++"],
+"bio": "Developing systematic alpha-generating strategies for global macro markets.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "Bocconi University", "degree": "M.Sc.", "major": "Finance", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "AlphaStream Hedge Fund", "description": "Backtested 500+ statistical arbitrage strategies."},
+{"start_year": 2017, "end_year": 2024, "company": "Global Macro Quants", "description": "Overlapping role managing cross-asset portfolios."}
+],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Reinforcement learning for dynamic position sizing.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Lucia Moretti", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Milan, IT"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I implemented a high-throughput signal processing pipeline using KDB+/Q that reduced data latency by 90% for our high-frequency trading desk. The hurdle was managing the memory fragmentation issues associated with large-scale vector operations on real-time market feeds and ensuring the persistence layer didn't block the execution threads during periods of extreme market volatility."},
+"timing": {"response_time": 3.4, "idle_time": 1.1},
+"typing": {"typing_speed": 580.4, "keystrokes": 355, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 355}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "David Choi",
+"profession_label": "Semiconductor Process Engineer",
+"years_of_experience": 11,
+"skills": ["Photolithography", "Dry Etching", "Thin Film Deposition", "JMP"],
+"bio": "Optimizing yield and defect reduction in 5nm node manufacturing processes.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "Seoul National University", "degree": "B.Sc.", "major": "Chemical Engineering", "gpa": 3.8}],
+"certifications": [{"name": "Six Sigma Black Belt", "issuer": "ASQ", "date": "2018-03-12", "skills": ["Process Control"]}],
+"experiences": [
+{"start_year": 2013, "end_year": 2018, "company": "NanoFab Korea", "description": "Yield improvement engineer for NAND flash production."},
+{"start_year": 2018, "end_year": 2024, "company": "Global Chip Foundries", "description": "Senior Engineer specializing in EUV scanner optimization."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Machine learning based defect classification for wafer inspection.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "David Choi", "linked_profiles": ["linkedin.com/in/dchoi-semi"]},
+"profile_metadata": {"last_updated": "2024-01-10", "location": "Hsinchu, TW"},
+"posts": [{"platform": "LinkedIn", "content": "EUV source power stability remains the biggest hurdle for high-volume manufacturing.", "likes": 320}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 890}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We were seeing a systematic yield drop due to photoresist collapse at high aspect ratios. I had to lead a task force to experiment with different surfactant concentrations in the rinse step and adjust the spin-dry parameters, which required analyzing thousands of SEM images to find the optimal recipe."},
+"timing": {"response_time": 240.2, "idle_time": 18.4},
+"typing": {"typing_speed": 38.5, "keystrokes": 310, "backspace_count": 25},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Anika Sharma",
+"profession_label": "Grid-Scale Storage Consultant",
+"years_of_experience": 12,
+"skills": ["BESS Modeling", "IEEE 1547", "Python", "LCOS Analysis"],
+"bio": "Specializing in the integration of Lithium-ion and Vanadium Redox Flow batteries into regional transmission networks.",
+"education": [
+{"start_year": 2008, "end_year": 2012, "school": "IIT Delhi", "degree": "B.Tech", "major": "Electrical Engineering", "gpa": 3.8},
+{"start_year": 2012, "end_year": 2014, "school": "Stanford University", "degree": "M.S.", "major": "Energy Resources", "gpa": 3.9}
+],
+"certifications": [{"name": "PMP", "issuer": "PMI", "date": "2018-05-20", "skills": ["Project Management"]}],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "NextEra Analytics", "description": "Optimized dispatch algorithms for 200MW storage assets."},
+{"start_year": 2019, "end_year": 2024, "company": "GridResilience Lab", "description": "Senior Consultant for state-level decarbonization roadmaps."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Thermal runaway propagation modeling for high-density racks.", "skills": ["COMSOL"]}]
+},
+"web_signals": {
+"identity": {"name": "Anika Sharma", "linked_profiles": ["linkedin.com/in/asharma-grid"]},
+"profile_metadata": {"last_updated": "2024-01-15", "location": "Palo Alto, CA"},
+"posts": [{"platform": "LinkedIn", "content": "The degradation curves on LFP are looking better than expected in high-cycling scenarios.", "likes": 342}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1205}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We struggled with inverter-driven stability issues when connecting a 50MW battery to a weak rural feeder. I had to coordinate with the OEM to adjust the phase-locked loop settings, which required weeks of field testing and harmonic analysis to prevent resonance."},
+"timing": {"response_time": 195.4, "idle_time": 14.2},
+"typing": {"typing_speed": 54.2, "keystrokes": 288, "backspace_count": 18},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Lukas Weber",
+"profession_label": "Principal FPGA Architect",
+"years_of_experience": 9,
+"skills": ["SystemVerilog", "UVM", "HLS", "PCIe Gen5"],
+"bio": "Pioneer in hardware-accelerated high-frequency trading engines and ultra-low latency signal processing architectures.",
+"education": [{"start_year": 2015, "end_year": 2019, "school": "TU Berlin", "degree": "B.Sc.", "major": "Electrical Engineering", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2019, "end_year": 2024, "company": "QuantSpeed Tech", "description": "Designed sub-100ns execution logic on Xilinx UltraScale+."},
+{"start_year": 2021, "end_year": 2024, "company": "Apex Trading Systems", "description": "Overlapping role architecting global market data decoders."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Custom neural engine for real-time risk assessment on FPGA.", "skills": ["RTL", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Lukas Weber", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Frankfurt, DE"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In architecting a 400G network interface for a low-latency trading cluster, I hit a critical bottleneck in the PCIe TLP parsing logic that introduced non-deterministic jitter. I optimized the data path by implementing a custom multi-stage pipeline with clock-domain crossing synchronization primitives that achieved zero-cycle stall performance under peak load conditions."},
+"timing": {"response_time": 2.1, "idle_time": 1.1},
+"typing": {"typing_speed": 620.5, "keystrokes": 365, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 365}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Amara Diallo",
+"profession_label": "Agricultural Yield Modeler",
+"years_of_experience": 7,
+"skills": ["GEE", "Random Forest", "Remote Sensing", "Agronomy"],
+"bio": "Leveraging satellite imagery and soil sensor networks to predict maize yields for smallholder farmers in the Sahel.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "University of Dakar", "degree": "B.Sc.", "major": "Agronomy", "gpa": 3.7}],
+"certifications": [{"name": "Google Cloud Data Engineer", "issuer": "Google", "date": "2021-11-10", "skills": ["Cloud Data"]}],
+"experiences": [
+{"start_year": 2017, "end_year": 2020, "company": "SahelAgri Data", "description": "Managed ground-truth data collection for 400+ test plots."},
+{"start_year": 2020, "end_year": 2024, "company": "EcoYield International", "description": "Developing regional food security dashboards for NGOs."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Drought resilience mapping using Sentinel-2 imagery.", "skills": ["Python", "GIS"]}]
+},
+"web_signals": {
+"identity": {"name": "Amara Diallo", "linked_profiles": ["linkedin.com/in/adiallo-agri"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Dakar, SN"},
+"posts": [{"platform": "Twitter", "content": "Early season NDVI looks promising but the lack of rainfall in the south is worrying.", "likes": 156}],
+"contributions": {"commits": [{"repo": "crop-indices-py", "timestamp": "2023-12-12"}]},
+"engagement": {"total_likes": 540}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Clouds were consistently ruining our optical satellite passes during the critical flowering stage of the crops. I had to pivot and integrate SAR data from Sentinel-1, which required a lot of manual calibration since the backscatter signal varies so much with soil moisture and leaf orientation."},
+"timing": {"response_time": 210.8, "idle_time": 9.5},
+"typing": {"typing_speed": 48.1, "keystrokes": 302, "backspace_count": 22},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Chen Wei",
+"profession_label": "Lead Infrastructure Architect",
+"years_of_experience": 11,
+"skills": ["Kubernetes", "Service Mesh", "Terraform", "Go"],
+"bio": "Scaling global cloud-native ecosystems to millions of requests per second through automated traffic engineering and self-healing systems.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "Peking University", "degree": "B.Sc.", "major": "Computer Science", "gpa": 3.9}],
+"certifications": [{"name": "CKA", "issuer": "CNCF", "date": "2019-04-15", "skills": ["Kubernetes"]}],
+"experiences": [
+{"start_year": 2013, "end_year": 2019, "company": "Baidu Cloud", "description": "Managed multi-region K8s clusters."},
+{"start_year": 2017, "end_year": 2024, "company": "CloudX Systems", "description": "Overlapping role leading the platform engineering group."}
+],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Custom Istio control plane for multi-tenant isolation.", "skills": ["Go", "Envoy"]}]
+},
+"web_signals": {
+"identity": {"name": "Chen Wei", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Beijing, CN"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-architected a legacy monolith into a globally distributed microservices mesh that reduced tail latency by 450ms while ensuring five-nines availability. The challenge was implementing a custom sidecar proxy that could handle dynamic rate limiting and circuit breaking at the kernel level via eBPF to minimize the overhead of traditional user-space networking filters."},
+"timing": {"response_time": 2.8, "idle_time": 1.2},
+"typing": {"typing_speed": 495.2, "keystrokes": 390, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 390}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Elena Petrov",
+"profession_label": "Aerospace Composites Engineer",
+"years_of_experience": 10,
+"skills": ["Fiber Placement", "Abaqus", "Damage Tolerance", "Python"],
+"bio": "Designing high-performance carbon-fiber structures for next-generation narrow-body aircraft wings.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "Bauman Moscow State Technical University", "degree": "B.Eng.", "major": "Aerospace Engineering", "gpa": 3.8}],
+"certifications": [],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "UAC Aerostructures", "description": "Manufacturing lead for composite tail sections."},
+{"start_year": 2019, "end_year": 2024, "company": "AviaCarbon Solutions", "description": "Senior Structural Analyst focusing on fatigue life prediction."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Automated defect detection using ultrasonic phased arrays.", "skills": ["Matlab", "NDT"]}]
+},
+"web_signals": {
+"identity": {"name": "Elena Petrov", "linked_profiles": ["linkedin.com/in/epetrov-aero"]},
+"profile_metadata": {"last_updated": "2024-01-22", "location": "Toulouse, FR"},
+"posts": [{"platform": "LinkedIn", "content": "Thermoset vs. Thermoplastic debate is heating up for primary structures.", "likes": 280}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 760}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Modeling the delamination behavior around fastened joints in thick laminates was consistently over-predicting failure loads. I had to refine our cohesive zone models to account for the actual ply-drop geometry observed in our CT scans, which meant rewriting part of our custom solver to handle the increased mesh density."},
+"timing": {"response_time": 225.1, "idle_time": 11.8},
+"typing": {"typing_speed": 42.6, "keystrokes": 315, "backspace_count": 25},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Jordan Smith-Jones",
+"profession_label": "Blockchain Protocol Architect",
+"years_of_experience": 6,
+"skills": ["Solidity", "Rust", "Zero-Knowledge Proofs", "EVM Internals"],
+"bio": "Revolutionizing decentralized finance by building the world's first hyper-scalable, privacy-preserving Layer 2 rollup solution.",
+"education": [{"start_year": 2015, "end_year": 2018, "school": "UC Berkeley", "degree": "B.Sc.", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "CryptoCore Labs", "description": "Lead developer for decentralized exchange protocol."},
+{"start_year": 2020, "end_year": 2024, "company": "Ethos Rollup", "description": "Overlapping role designing zk-SNARK circuits."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Cross-chain bridge with formal verification of safety properties.", "skills": ["Rust", "TLA+"]}]
+},
+"web_signals": {
+"identity": {"name": "Jordan Smith-Jones", "linked_profiles": ["github.com/jsmith-jones-zk"]},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "San Francisco, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a novel zero-knowledge aggregation protocol that allows for the recursive validation of 10,000 transactions into a single proof of constant size. The main hurdle was optimizing the elliptic curve pairings to ensure the proof generation process remained efficient enough to run on standard consumer hardware without compromising the cryptographic security of the underlying circuit."},
+"timing": {"response_time": 1.9, "idle_time": 0.8},
+"typing": {"typing_speed": 850.0, "keystrokes": 348, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 348}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Hiroshi Tanaka",
+"profession_label": "Industrial Control Systems Security",
+"years_of_experience": 11,
+"skills": ["Modbus/TCP", "Wireshark", "Splunk", "Python"],
+"bio": "Protecting manufacturing assets from lateral movement and specialized PLC-based malware.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "Keio University", "degree": "B.Sc.", "major": "Information Science", "gpa": 3.7}],
+"certifications": [{"name": "GICSP", "issuer": "GIAC", "date": "2019-06-25", "skills": ["Industrial Security"]}],
+"experiences": [
+{"start_year": 2013, "end_year": 2018, "company": "CyberShield Manufacturing", "description": "Security auditor for robotic assembly lines."},
+{"start_year": 2018, "end_year": 2024, "company": "Global Industrial Defense", "description": "Senior IR Consultant for critical infrastructure."}
+],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Anomaly detection engine for S7 protocol traffic.", "skills": ["Zeek", "ML"]}]
+},
+"web_signals": {
+"identity": {"name": "Hiroshi Tanaka", "linked_profiles": ["linkedin.com/in/htanaka-ics"]},
+"profile_metadata": {"last_updated": "2024-02-14", "location": "Osaka, JP"},
+"posts": [{"platform": "LinkedIn", "content": "Ransomware groups are increasingly targeting the engineering workstations, not just the IT servers.", "likes": 185}],
+"contributions": {"commits": [{"repo": "ics-parser-tool", "timestamp": "2023-11-20"}]},
+"engagement": {"total_likes": 620}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Trying to implement network monitoring on an old plant network that still used unmanaged hubs and ancient proprietary serial-to-ethernet converters was a nightmare. We had to install passive taps at the cabinet level and build custom decoders just to get visibility into what the HMI was actually doing."},
+"timing": {"response_time": 178.6, "idle_time": 10.1},
+"typing": {"typing_speed": 52.4, "keystrokes": 295, "backspace_count": 12},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Sofia Rossi",
+"profession_label": "Senior Genomic Researcher",
+"years_of_experience": 8,
+"skills": ["CRISPR Design", "Nextflow", "Deep Learning", "BWA-MEM"],
+"bio": "Pioneering the use of generative AI to design high-specificity guide RNAs for gene therapy applications.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "University of Milan", "degree": "Ph.D.", "major": "Biotechnology", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "GenomTech Solutions", "description": "Lead Scientist for CRISPR off-target analysis."},
+{"start_year": 2020, "end_year": 2024, "company": "BioLogic AI", "description": "Overlapping role developing predictive binding models."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Transformer-based model for DNA repair outcome prediction.", "skills": ["PyTorch"]}]
+},
+"web_signals": {
+"identity": {"name": "Sofia Rossi", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-02", "location": "Milan, IT"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a highly efficient bioinformatics pipeline that utilized attention mechanisms to predict off-target CRISPR activity with an accuracy exceeding 99.5%. The major technical hurdle was the computational cost of performing massive sequence alignments across the entire human genome in real-time, which I solved by implementing a customized indexing strategy and parallelizing the search across thousands of GPU cores."},
+"timing": {"response_time": 2.5, "idle_time": 0.9},
+"typing": {"typing_speed": 740.0, "keystrokes": 412, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 412}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Samuel Nkosi",
+"profession_label": "Urban Water Management Specialist",
+"years_of_experience": 14,
+"skills": ["EPANET", "GIS", "Asset Management", "Hydrology"],
+"bio": "Optimizing water distribution networks to reduce non-revenue water and improve reliability in aging urban infrastructures.",
+"education": [
+{"start_year": 2006, "end_year": 2010, "school": "University of the Witwatersrand", "degree": "B.Sc.", "major": "Civil Engineering", "gpa": 3.6},
+{"start_year": 2010, "end_year": 2012, "school": "University of Cape Town", "degree": "M.Sc.", "major": "Water Engineering", "gpa": 3.7}
+],
+"certifications": [{"name": "Pr.Eng", "issuer": "ECSA", "date": "2016-11-15", "skills": ["Engineering Practice"]}],
+"experiences": [
+{"start_year": 2012, "end_year": 2018, "company": "Johannesburg Water", "description": "Operations Engineer managing maintenance for three districts."},
+{"start_year": 2018, "end_year": 2024, "company": "Zenzele Water Consultants", "description": "Principal Engineer for regional network masterplans."}
+],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "IoT-based leak detection pilot program.", "skills": ["Sensors", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Samuel Nkosi", "linked_profiles": ["linkedin.com/in/snkosi-water"]},
+"profile_metadata": {"last_updated": "2024-01-05", "location": "Johannesburg, ZA"},
+"posts": [{"platform": "LinkedIn", "content": "Pressure management is often the most cost-effective way to reduce pipe bursts.", "likes": 128}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 480}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In a township expansion project, the existing paper records for the water mains were completely inaccurate. We had to spend months using ground-penetrating radar and acoustic sensors just to map the network before we could even start the hydraulic modeling for the new connections."},
+"timing": {"response_time": 205.4, "idle_time": 15.6},
+"typing": {"typing_speed": 45.3, "keystrokes": 275, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Isabella Castiblanco",
+"profession_label": "FinTech Compliance Officer",
+"years_of_experience": 7,
+"skills": ["AML/KYC", "Sanctions Screening", "Python", "SQL"],
+"bio": "Expert in designing automated compliance frameworks and real-time fraud detection systems for neo-banks and crypto exchanges.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "University of the Andes", "degree": "B.A.", "major": "Economics", "gpa": 3.9}],
+"certifications": [{"name": "CAMS", "issuer": "ACAMS", "date": "2019-10-15", "skills": ["Anti-Money Laundering"]}],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "NovaBank Colombia", "description": "Reduced false positives in AML alerts by 40%."},
+{"start_year": 2020, "end_year": 2024, "company": "BitGuard Compliance", "description": "Overlapping role managing global sanctions updates."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Machine learning based transaction monitoring engine.", "skills": ["ML", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Isabella Castiblanco", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Bogota, CO"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I architected an automated sanctions screening system that integrated real-time updates from 50+ global regulators with zero downtime. The primary hurdle was the high volume of false positives generated by ambiguous name matching algorithms, which I resolved by implementing a sophisticated fuzzy matching logic and a secondary machine learning layer that achieved a 95% reduction in manual review requirements."},
+"timing": {"response_time": 3.1, "idle_time": 1.1},
+"typing": {"typing_speed": 610.5, "keystrokes": 420, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 420}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Thomas Gallagher",
+"profession_label": "Subsea Pipeline Inspector",
+"years_of_experience": 11,
+"skills": ["ROV Operation", "Non-Destructive Testing", "Offshore Logistics", "GIS"],
+"bio": "Managing structural integrity inspections for underwater gas infrastructure in the North Sea.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "University of Aberdeen", "degree": "B.Eng.", "major": "Mechanical Engineering", "gpa": 3.5}],
+"certifications": [{"name": "CSWIP 3.1U", "issuer": "TWI", "date": "2015-04-10", "skills": ["Underwater Inspection"]}],
+"experiences": [
+{"start_year": 2013, "end_year": 2018, "company": "DeepScan Offshore", "description": "ROV pilot for deepwater asset monitoring."},
+{"start_year": 2018, "end_year": 2024, "company": "NorthSea Energy Partners", "description": "Senior Inspector for pipeline maintenance programs."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Autonomous ROV survey for pipeline span detection.", "skills": ["Automation"]}]
+},
+"web_signals": {
+"identity": {"name": "Thomas Gallagher", "linked_profiles": ["linkedin.com/in/tgallagher-subsea"]},
+"profile_metadata": {"last_updated": "2023-11-20", "location": "Aberdeen, UK"},
+"posts": [{"platform": "LinkedIn", "content": "New sonar imaging tech is really making the silt management easier during inspections.", "likes": 95}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 310}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We were seeing unexplained metal loss on a specific flange section that didn't match our corrosion models. It turned out to be localized MIC (microbiologically influenced corrosion) caused by a specific sediment buildup, and we had to redesign the cathodic protection system for that entire segment."},
+"timing": {"response_time": 182.5, "idle_time": 12.8},
+"typing": {"typing_speed": 48.7, "keystrokes": 298, "backspace_count": 11},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Yuki Sato",
+"profession_label": "Deep Learning Research Scientist",
+"years_of_experience": 5,
+"skills": ["GANs", "Diffusion Models", "PyTorch", "CUDA"],
+"bio": "Pushing the boundaries of generative modeling and neural architecture search for high-fidelity image synthesis.",
+"education": [{"start_year": 2016, "end_year": 2020, "school": "University of Tokyo", "degree": "B.Sc.", "major": "Mathematics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2020, "end_year": 2024, "company": "VisionCore AI", "description": "Led the generative media research team."},
+{"start_year": 2022, "end_year": 2024, "company": "SynthMedia Labs", "description": "Overlapping role developing proprietary text-to-video models."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Large-scale pre-training of latent diffusion models on 5B images.", "skills": ["Python", "HPC"]}]
+},
+"web_signals": {
+"identity": {"name": "Yuki Sato", "linked_profiles": ["github.com/ysato-genai"]},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Tokyo, JP"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I pioneered a novel training objective for generative adversarial networks that effectively eliminated mode collapse across diverse datasets. The technical hurdle was managing the gradient stability during the adversarial optimization process, which I addressed by implementing a localized spectral normalization technique and a custom weight-initialization scheme that ensured consistent convergence even with extremely large batch sizes on distributed GPU clusters."},
+"timing": {"response_time": 2.4, "idle_time": 0.7},
+"typing": {"typing_speed": 790.0, "keystrokes": 435, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 435}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Fatima Zahra",
+"profession_label": "5G Network Optimizer",
+"years_of_experience": 9,
+"skills": ["O-RAN", "Beamforming", "Python", "LTE/5G Signaling"],
+"bio": "Improving spectral efficiency and massive MIMO performance for high-density urban 5G deployments.",
+"education": [{"start_year": 2011, "end_year": 2015, "school": "Cairo University", "degree": "B.Sc.", "major": "Electronics", "gpa": 3.85}],
+"certifications": [],
+"experiences": [
+{"start_year": 2015, "end_year": 2019, "company": "Vodafone Egypt", "description": "Radio network planning for metro area expansion."},
+{"start_year": 2019, "end_year": 2024, "company": "Nokia Networks", "description": "Senior Optimization Engineer for mid-band rollout."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "AI-based traffic steering for cell edge users.", "skills": ["ML", "R"]}]
+},
+"web_signals": {
+"identity": {"name": "Fatima Zahra", "linked_profiles": ["linkedin.com/in/fzahra-5g"]},
+"profile_metadata": {"last_updated": "2024-01-18", "location": "Cairo, EG"},
+"posts": [{"platform": "LinkedIn", "content": "Open RAN interoperability is improving, but the power consumption gap is still a concern.", "likes": 245}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 890}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In a crowded stadium deployment, the inter-cell interference was making the 5G data rates drop significantly during match times. I had to design a custom tilt and power-balancing scheme across 12 sectors, which involved monitoring the SINR in real-time and adjusting the beamforming weights manually to find the sweet spot."},
+"timing": {"response_time": 198.2, "idle_time": 12.4},
+"typing": {"typing_speed": 51.5, "keystrokes": 305, "backspace_count": 16},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dmitry Ivanov",
+"profession_label": "Advanced Malware Analyst",
+"years_of_experience": 12,
+"skills": ["IDA Pro", "GDB", "Kernel Exploit Dev", "Assembly"],
+"bio": "Deep-dive expert in analyzing advanced persistent threats and developing zero-day exploit mitigations for enterprise security vendors.",
+"education": [{"start_year": 2008, "end_year": 2012, "school": "Moscow State University", "degree": "B.Sc.", "major": "Mathematics", "gpa": 4.0}],
+"certifications": [{"name": "GREM", "issuer": "GIAC", "date": "2016-12-05", "skills": ["Reverse Engineering"]}],
+"experiences": [
+{"start_year": 2012, "end_year": 2019, "company": "Kaspersky Lab", "description": "Lead researcher for APT analysis group."},
+{"start_year": 2017, "end_year": 2024, "company": "CyberSentinel Inc", "description": "Overlapping role leading red team operations."}
+],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Custom sandbox for evading advanced anti-VM detection in malware.", "skills": ["C", "Assembly"]}]
+},
+"web_signals": {
+"identity": {"name": "Dmitry Ivanov", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Nicosia, CY"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I successfully reverse-engineered a novel kernel-mode rootkit that utilized hardware-assisted virtualization to hide its persistence. The primary technical hurdle was bypassing the rootkit's integrity checks on the MSR registers, which I achieved by developing a custom hypervisor that monitored the rootkit's execution in a strictly controlled environment while intercepting all low-level system calls without alerting the malicious code."},
+"timing": {"response_time": 2.2, "idle_time": 0.8},
+"typing": {"typing_speed": 680.4, "keystrokes": 415, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 415}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Chloe Dupont",
+"profession_label": "Supply Chain Sustainability Lead",
+"years_of_experience": 8,
+"skills": ["LCA Modeling", "Traceability Systems", "Tableau", "SQL"],
+"bio": "Implementing blockchain-based transparency for ethical coffee and cocoa sourcing globally.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "HEC Paris", "degree": "M.Sc.", "major": "Sustainability", "gpa": 3.8}],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "FairTrade Tech", "description": "Developed farmer payment tracking systems in East Africa."},
+{"start_year": 2020, "end_year": 2024, "company": "Global Sourcing Group", "description": "Managing the scope-3 carbon reporting for food logistics."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Automating life-cycle assessments for plastic-alternative packaging.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Chloe Dupont", "linked_profiles": ["linkedin.com/in/cdupont-sust"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Geneva, CH"},
+"posts": [{"platform": "LinkedIn", "content": "Transparency is not just about data, it is about trust at the source level.", "likes": 412}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1150}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Integrating our traceability app with the disparate bookkeeping habits of 200 different small cooperatives in rural regions was very difficult. We ended up having to build a light, offline-first sync engine because the mobile data coverage was so inconsistent that the standard web-based solution kept failing."},
+"timing": {"response_time": 188.4, "idle_time": 13.5},
+"typing": {"typing_speed": 49.2, "keystrokes": 320, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Rajesh Iyer",
+"profession_label": "Database Internals Engineer",
+"years_of_experience": 10,
+"skills": ["C++", "Storage Engines", "B-Trees", "LSM-Trees"],
+"bio": "Deeply focused on building high-performance storage kernels and distributed consensus algorithms for the next generation of databases.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "IIT Bombay", "degree": "B.Tech", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2014, "end_year": 2020, "company": "DataStore Systems", "description": "Optimized write-ahead logs for NVMe storage."},
+{"start_year": 2018, "end_year": 2024, "company": "CloudDB Labs", "description": "Overlapping role leading the distributed transaction team."}
+],
+"projects": [{"start_year": 2020, "end_year": 2024, "description": "Custom LSM-tree implementation for ultra-high ingest rates.", "skills": ["C++", "Rust"]}]
+},
+"web_signals": {
+"identity": {"name": "Rajesh Iyer", "linked_profiles": ["github.com/riyer-db"]},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Bangalore, IN"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-engineered a distributed database storage engine that increased write throughput by 4x by implementing a tiered compaction strategy for LSM-trees. The primary technical hurdle was minimizing the read amplification while preventing the compaction threads from saturating the I/O bandwidth, which I resolved by implementing a sophisticated rate-limiting algorithm and a customized bloom filter for multi-level data structures."},
+"timing": {"response_time": 3.4, "idle_time": 1.1},
+"typing": {"typing_speed": 710.2, "keystrokes": 385, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 385}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Beatriz Hernandez",
+"profession_label": "Geothermal Energy Geologist",
+"years_of_experience": 11,
+"skills": ["Reservoir Modeling", "Seismic Interpretation", "Petrel", "GIS"],
+"bio": "Identifying and characterizing geothermal resources for sustainable power generation in Central America.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "UNAM Mexico", "degree": "B.Sc.", "major": "Geology", "gpa": 3.75}],
+"certifications": [],
+"experiences": [
+{"start_year": 2013, "end_year": 2018, "company": "GeoThermal MX", "description": "Field geologist for high-enthalpy resource exploration."},
+{"start_year": 2018, "end_year": 2024, "company": "Renewable Earth Systems", "description": "Senior Reservoir Engineer modeling thermal production."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Induced seismicity monitoring for enhanced geothermal systems.", "skills": ["Seismology"]}]
+},
+"web_signals": {
+"identity": {"name": "Beatriz Hernandez", "linked_profiles": ["linkedin.com/in/bhernandez-geo"]},
+"profile_metadata": {"last_updated": "2024-01-12", "location": "San Salvador, SV"},
+"posts": [{"platform": "LinkedIn", "content": "The potential for supercritical steam in this region is immense if we can solve the well-bore scaling.", "likes": 165}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 530}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We encountered massive fluid losses during a deep exploratory well that threatened to stall the whole project. I had to quickly integrate real-time drilling data with our structural model to find a new casing point that would seal off the fault zone while still reaching the target reservoir."},
+"timing": {"response_time": 192.6, "idle_time": 14.1},
+"typing": {"typing_speed": 46.8, "keystrokes": 288, "backspace_count": 19},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Liam Walker",
+"profession_label": "HFT Quantitative Trader",
+"years_of_experience": 8,
+"skills": ["Machine Learning", "C++", "Market Microstructure", "KDB+"],
+"bio": "Expert in developing high-frequency arbitrage strategies and predictive order flow models for global equity markets.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "University of Chicago", "degree": "B.Sc.", "major": "Statistics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2021, "company": "EdgeTrade Quants", "description": "Managed a $200M book for mean-reversion strategies."},
+{"start_year": 2019, "end_year": 2024, "company": "Swift Capital Management", "description": "Overlapping role building low-latency signal generators."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Reinforcement learning for optimal trade execution in fragmented markets.", "skills": ["Python", "RL"]}]
+},
+"web_signals": {
+"identity": {"name": "Liam Walker", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Chicago, IL"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a highly optimized trading engine that processes over 500,000 messages per second with a median latency of less than 10 microseconds. The primary hurdle was the non-deterministic latency spikes caused by garbage collection in the underlying data platform, which I eliminated by implementing a custom memory-mapped ring buffer and off-heap storage system for all market data structures and order state variables."},
+"timing": {"response_time": 3.2, "idle_time": 1.2},
+"typing": {"typing_speed": 645.0, "keystrokes": 425, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 425}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Aisha Al-Sayed",
+"profession_label": "Satellite Propulsion Engineer",
+"years_of_experience": 7,
+"skills": ["Hall Thrusters", "Plasma Physics", "Python", "CAD"],
+"bio": "Designing high-efficiency electric propulsion systems for small satellites and constellation management.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "University of Michigan", "degree": "B.Sc.", "major": "Aerospace Engineering", "gpa": 3.9}],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2021, "company": "Orbital Dynamics Corp", "description": "Thermal lead for thruster housing redesign."},
+{"start_year": 2021, "end_year": 2024, "company": "Zenith Space Systems", "description": "Propulsion architect for deep-space cubesat mission."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Miniaturized xenon feed system for 3U cubesat.", "skills": ["Fluid Dynamics"]}]
+},
+"web_signals": {
+"identity": {"name": "Aisha Al-Sayed", "linked_profiles": ["linkedin.com/in/aalsayed-space"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Ann Arbor, MI"},
+"posts": [{"platform": "Twitter", "content": "Magnetic shielding in these small thrusters is surprisingly tricky to model.", "likes": 312}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1240}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We were seeing accelerated erosion of the thruster's ceramic channel during long-duration vacuum tests. I had to develop a new diagnostic using high-speed imaging to capture the plasma oscillation modes, which allowed us to tweak the magnetic field topology and double the thruster's expected operational life."},
+"timing": {"response_time": 212.4, "idle_time": 10.8},
+"typing": {"typing_speed": 49.8, "keystrokes": 315, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Ivan Petrovic",
+"profession_label": "Senior Automotive Embedded Systems",
+"years_of_experience": 11,
+"skills": ["CAN-bus", "AUTOSAR", "Embedded C++", "UDS"],
+"bio": "Expert in designing safety-critical electronic control units and secure communication protocols for autonomous vehicle architectures.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "University of Belgrade", "degree": "B.Sc.", "major": "Electrical Engineering", "gpa": 3.8}],
+"certifications": [],
+"experiences": [
+{"start_year": 2013, "end_year": 2019, "company": "BalkanAuto Systems", "description": "Lead developer for steering control software."},
+{"start_year": 2017, "end_year": 2024, "company": "Velocity Motors", "description": "Overlapping role leading the vehicle security group."}
+],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Secure gateway with hardware-accelerated message authentication.", "skills": ["C", "Security"]}]
+},
+"web_signals": {
+"identity": {"name": "Ivan Petrovic", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Belgrade, RS"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-designed the gateway architecture for an electric vehicle platform that consolidated 50+ ECU communications into a single deterministic bus. The primary hurdle was ensuring hard real-time performance for safety-critical messages while managing the increased bandwidth requirements of high-speed sensor data, which I resolved by implementing a custom priority-based arbitration scheme and optimizing the interrupt handling at the kernel level."},
+"timing": {"response_time": 2.8, "idle_time": 1.1},
+"typing": {"typing_speed": 580.4, "keystrokes": 440, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 440}
+}
+]
+},
+
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Arjan Van de Berg",
+"profession_label": "Precision Forestry Manager",
+"years_of_experience": 12,
+"skills": ["LiDAR Processing", "Silviculture", "QGIS", "Python"],
+"bio": "Specializing in the use of terrestrial and aerial LiDAR to optimize harvest cycles and assess carbon sequestration in managed coniferous forests.",
+"education": [
+{"start_year": 2008, "end_year": 2012, "school": "Wageningen University", "degree": "B.Sc.", "major": "Forestry", "gpa": 3.8},
+{"start_year": 2012, "end_year": 2017, "school": "University of British Columbia", "degree": "Ph.D.", "major": "Forest Resources Management", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2021, "company": "Northern Timber Group", "description": "Developed automated biomass estimation scripts for a 50k-hectare estate."},
+{"start_year": 2021, "end_year": 2024, "company": "EcoSilvis Analytics", "description": "Senior Analyst for regenerative forestry projects."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Species classification using multi-spectral drone imagery.", "skills": ["Remote Sensing"]}]
+},
+"web_signals": {
+"identity": {"name": "Arjan Van de Berg", "linked_profiles": ["researchgate.net/profile/Arjan_Berg"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Vancouver, CA"},
+"posts": [{"platform": "LinkedIn", "content": "The accuracy of under-canopy LiDAR is finally reaching operational standards.", "likes": 112}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 450}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Filtering out ground-level vegetation from high-density point clouds in steep terrain was consistently producing errors in our digital terrain models. I had to implement a custom CSF (Cloth Simulation Filter) with adjusted parameters for high-slope areas to get the accurate diameter-at-breast-height measurements we needed."},
+"timing": {"response_time": 185.2, "idle_time": 12.4},
+"typing": {"typing_speed": 52.4, "keystrokes": 312, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Siddharth Menon",
+"profession_label": "Senior Distributed Systems Engineer",
+"years_of_experience": 9,
+"skills": ["Rust", "Distributed Consensus", "eBPF", "Kubernetes Internals"],
+"bio": "Building high-performance, fault-tolerant infrastructure kernels for global-scale microservices and real-time data streaming.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "IIT Madras", "degree": "B.Tech", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2022, "company": "CoreCloud Labs", "description": "Rewrote the scheduler for a proprietary container orchestrator."},
+{"start_year": 2020, "end_year": 2024, "company": "HyperScale Infra", "description": "Overlapping role leading the kernel networking group."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Rust-based implementation of a zero-copy Raft consensus library.", "skills": ["Rust", "Systems Programming"]}]
+},
+"web_signals": {
+"identity": {"name": "Siddharth Menon", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Bangalore, IN"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I architected a high-performance distributed consensus engine that utilized a custom zero-copy networking stack to achieve sub-millisecond tail latencies across global regions. The primary challenge was managing the non-deterministic interleaving of state machine replication steps and I/O polling, which I resolved by implementing a lock-free event loop and leveraging eBPF for kernel-level traffic steering and deduplication."},
+"timing": {"response_time": 2.4, "idle_time": 0.8},
+"typing": {"typing_speed": 740.5, "keystrokes": 412, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 412}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Marta Solis",
+"profession_label": "Subsurface Carbon Modeler",
+"years_of_experience": 10,
+"skills": ["Reservoir Engineering", "Petrel", "Python", "Carbon Capture (CCS)"],
+"bio": "Expert in reactive transport modeling for evaluating the long-term stability of CO2 storage in saline aquifers and depleted oil reservoirs.",
+"education": [
+{"start_year": 2010, "end_year": 2014, "school": "Texas A&M University", "degree": "B.Sc.", "major": "Petroleum Engineering", "gpa": 3.7},
+{"start_year": 2014, "end_year": 2016, "school": "Stanford University", "degree": "M.Sc.", "major": "Energy Resources", "gpa": 3.8}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "Strata Energy", "description": "Simulation engineer for offshore CO2 injection pilot projects."},
+{"start_year": 2020, "end_year": 2024, "company": "CarbonSafe Consulting", "description": "Principal modeler for regional sequestration feasibility studies."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Assessing brine displacement risks in fractured reservoirs.", "skills": ["Hydrology"]}]
+},
+"web_signals": {
+"identity": {"name": "Marta Solis", "linked_profiles": ["linkedin.com/in/msolis-carbon"]},
+"profile_metadata": {"last_updated": "2024-01-20", "location": "Houston, TX"},
+"posts": [{"platform": "LinkedIn", "content": "Pore-pressure monitoring is the most underrated aspect of CCS risk management.", "likes": 156}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 390}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Integrating the geochemistry of the host rock into the flow model was difficult because the reaction rates changed so drastically with local temperature fluctuations. I had to use a dual-porosity approach to capture the fast-path flow vs. the slow-matrix reaction, which took a lot of computational tuning to converge."},
+"timing": {"response_time": 210.6, "idle_time": 14.5},
+"typing": {"typing_speed": 44.8, "keystrokes": 305, "backspace_count": 12},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Julian Thorne",
+"profession_label": "Lead AI Ethics & Safety Engineer",
+"years_of_experience": 7,
+"skills": ["Adversarial Testing", "RLHF", "PyTorch", "Model Interpretability"],
+"bio": "Securing the future of artificial intelligence through rigorous adversarial evaluation and the development of robust alignment protocols for frontier models.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "Oxford University", "degree": "B.A.", "major": "Philosophy & Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "NeuralEthics Lab", "description": "Developed frameworks for mitigating bias in large language models."},
+{"start_year": 2021, "end_year": 2024, "company": "AlignSystems AI", "description": "Overlapping role leading the red-teaming group for multimodal agents."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Automated pipeline for detecting jailbreak attempts in real-time.", "skills": ["Python", "NLP"]}]
+},
+"web_signals": {
+"identity": {"name": "Julian Thorne", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "London, UK"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I spearheaded the development of a novel interpretability framework that utilized integrated gradients and activation patching to identify the specific circuits responsible for toxic output generation in trillion-parameter models. The primary hurdle was the high dimensionality of the latent space and the computational cost of performing exhaustive attribution maps across the entire network architecture during the alignment phase."},
+"timing": {"response_time": 2.8, "idle_time": 0.9},
+"typing": {"typing_speed": 820.0, "keystrokes": 425, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 425}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Kenji Nakamura",
+"profession_label": "High-Pressure Materials Scientist",
+"years_of_experience": 13,
+"skills": ["Diamond Anvil Cells", "Synchrotron X-ray", "Python", "DFT Modeling"],
+"bio": "Exploring the phase behavior of planetary ices and superconductors under extreme pressure conditions exceeding 200 GPa.",
+"education": [
+{"start_year": 2007, "end_year": 2011, "school": "University of Tokyo", "degree": "B.Sc.", "major": "Physics", "gpa": 3.9},
+{"start_year": 2011, "end_year": 2016, "school": "Carnegie Institution for Science", "degree": "Ph.D.", "major": "Geophysics", "gpa": 4.0}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "ExtremeStates Lab", "description": "Research scientist for metallic hydrogen discovery efforts."},
+{"start_year": 2020, "end_year": 2024, "company": "DeepMatter Technologies", "description": "Senior Researcher for novel superhard materials."}
+],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Automated pressure-stepping controllers for DAC experiments.", "skills": ["LabVIEW", "Control Systems"]}]
+},
+"web_signals": {
+"identity": {"name": "Kenji Nakamura", "linked_profiles": ["researchgate.net/profile/Kenji_Nakamura_Extreme"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Tsukuba, JP"},
+"posts": [{"platform": "Twitter", "content": "Just got the X-ray diffraction data back from the Spring-8 run. The crystal structure at 180GPa is fascinating.", "likes": 312}],
+"contributions": {"commits": [{"repo": "dac-diffraction-tools", "timestamp": "2023-12-15"}]},
+"engagement": {"total_likes": 1250}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Maintaining the alignment of the diamond anvils during cryogenic cooling was extremely difficult due to the thermal contraction of the cell body. I had to design a custom titanium-zirconium alloy cell and a motorized alignment stage that could be adjusted in situ inside the cryostat."},
+"timing": {"response_time": 235.4, "idle_time": 15.2},
+"typing": {"typing_speed": 46.2, "keystrokes": 305, "backspace_count": 18},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Sarah Van Ness",
+"profession_label": "Senior Cloud Infrastructure Architect",
+"years_of_experience": 11,
+"skills": ["Terraform", "Istio", "Golang", "Zero-Trust Security"],
+"bio": "Architecting hyper-resilient cloud ecosystems and automated compliance engines for global financial institutions and Fortune 100 enterprises.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "Cornell University", "degree": "B.Sc.", "major": "Information Science", "gpa": 3.9}],
+"certifications": [{"name": "AWS Pro Architect", "issuer": "Amazon", "date": "2020-05-15", "skills": ["Cloud Architecture"]}],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "Vanguard Tech", "description": "Led the migration of 500+ microservices to EKS."},
+{"start_year": 2017, "end_year": 2024, "company": "CloudSecure Global", "description": "Overlapping role leading the platform security group."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Automated security policy enforcement at the service mesh layer.", "skills": ["Rego", "OPA"]}]
+},
+"web_signals": {
+"identity": {"name": "Sarah Van Ness", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "New York, NY"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I engineered a globally distributed service mesh that achieved sub-millisecond propagation of security policies across multi-cloud regions using a custom gossip protocol. The primary challenge was preventing race conditions in the identity verification state machine while maintaining zero-downtime deployments for the underlying infrastructure-as-code pipelines during peak traffic periods."},
+"timing": {"response_time": 2.1, "idle_time": 1.1},
+"typing": {"typing_speed": 690.5, "keystrokes": 385, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 385}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Isaac Okonkwo",
+"profession_label": "Microgrid Control Systems Engineer",
+"years_of_experience": 8,
+"skills": ["PLC Programming", "Modbus", "Battery Management Systems", "Python"],
+"bio": "Designing autonomous energy management systems for islanded solar-plus-storage projects in sub-Saharan Africa.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "University of Lagos", "degree": "B.Eng.", "major": "Electrical Engineering", "gpa": 3.8}],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2020, "company": "Lagos Power Lab", "description": "Implemented load-shedding algorithms for community microgrids."},
+{"start_year": 2020, "end_year": 2024, "company": "RuralElectrify Solutions", "description": "Senior Control Engineer for commercial-industrial hybrid systems."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Smart-inverter frequency response tuning for weak grids.", "skills": ["Control Theory"]}]
+},
+"web_signals": {
+"identity": {"name": "Isaac Okonkwo", "linked_profiles": ["linkedin.com/in/iokonkwo-power"]},
+"profile_metadata": {"last_updated": "2024-01-05", "location": "Lagos, NG"},
+"posts": [{"platform": "LinkedIn", "content": "Black-start capability is the difference between a real microgrid and just a backup battery.", "likes": 210}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 540}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We had a recurring issue with voltage instability when a large industrial motor would start on an islanded inverter system. I had to implement a fast-acting frequency-watt control loop in the PLC that would momentarily ramp down non-critical loads to prevent the system from tripping on undervoltage."},
+"timing": {"response_time": 192.4, "idle_time": 13.8},
+"typing": {"typing_speed": 49.2, "keystrokes": 298, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Marcus Thorne-Blackwood",
+"profession_label": "Full-Stack Cryptographer",
+"years_of_experience": 6,
+"skills": ["Solidity", "ZK-Rollups", "Rust", "EVM Internals"],
+"bio": "Building the future of decentralized finance by developing hyper-scalable L2 solutions and zero-knowledge privacy protocols for the global economy.",
+"education": [{"start_year": 2015, "end_year": 2019, "school": "Stanford University", "degree": "B.Sc.", "major": "Mathematics & CS", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2019, "end_year": 2023, "company": "Ethos Protocols", "description": "Developed high-throughput smart contract audit tools."},
+{"start_year": 2021, "end_year": 2024, "company": "PrivatX Rollup", "description": "Overlapping role leading the circuit design group."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Implementation of PLONK-based recursive SNARKs.", "skills": ["Rust", "ZKPs"]}]
+},
+"web_signals": {
+"identity": {"name": "Marcus Thorne-Blackwood", "linked_profiles": ["github.com/mthorne-zk"]},
+"profile_metadata": {"last_updated": "2024-03-02", "location": "Palo Alto, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a novel zero-knowledge proof system that allowed for the recursive aggregation of 100,000 transactions into a single proof of constant size. The major technical hurdle was optimizing the elliptic curve pairings to ensure that the verification process remained efficient enough to run on standard consumer hardware without compromising the cryptographic integrity of the underlying zk-SNARK circuits."},
+"timing": {"response_time": 2.5, "idle_time": 0.7},
+"typing": {"typing_speed": 780.0, "keystrokes": 395, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 395}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Claire Beaumont",
+"profession_label": "Battery Recycling Process Chemist",
+"years_of_experience": 9,
+"skills": ["Hydrometallurgy", "Solvent Extraction", "Mass Spectrometry", "R"],
+"bio": "Optimizing closed-loop hydrometallurgical processes to recover battery-grade Lithium and Cobalt from black mass with >98% efficiency.",
+"education": [
+{"start_year": 2011, "end_year": 2015, "school": "Imperial College London", "degree": "B.Sc.", "major": "Chemistry", "gpa": 3.85},
+{"start_year": 2015, "end_year": 2018, "school": "ETH Zurich", "degree": "Ph.D.", "major": "Chemical Engineering", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2021, "company": "ReVolt Materials", "description": "Process lead for the pilot-scale leaching line."},
+{"start_year": 2021, "end_year": 2024, "company": "CircularLithium Tech", "description": "Senior Chemist focusing on impurity removal from recycled precursors."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Life-cycle assessment of direct recycling vs. pyrometallurgy.", "skills": ["LCA Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Claire Beaumont", "linked_profiles": ["linkedin.com/in/cbeaumont-chem"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Zurich, CH"},
+"posts": [{"platform": "LinkedIn", "content": "Graphite recovery is finally becoming economically viable. Big win for circularity.", "likes": 182}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 670}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Removing Aluminum and Copper contaminants during the initial leaching phase was resulting in high yield losses of Cobalt. I had to redesign the pH-staged precipitation protocol to use a specific organic coagulant, which required balancing the reagent costs against the final purity requirements of the cathode manufacturer."},
+"timing": {"response_time": 225.2, "idle_time": 14.8},
+"typing": {"typing_speed": 45.4, "keystrokes": 320, "backspace_count": 16},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dmitry Volkov",
+"profession_label": "Senior Low-Latency Kernel Developer",
+"years_of_experience": 13,
+"skills": ["C++", "Kernel Bypass", "DPDK", "AVX-512"],
+"bio": "Expert in optimizing the Linux networking stack and developing high-performance, zero-copy packet processing engines for high-frequency trading platforms.",
+"education": [{"start_year": 2008, "end_year": 2012, "school": "Saint Petersburg University", "degree": "B.Sc.", "major": "Mathematics", "gpa": 3.95}],
+"certifications": [],
+"experiences": [
+{"start_year": 2012, "end_year": 2018, "company": "FastFlow Systems", "description": "Lead developer for ultra-low latency FPGA-to-host drivers."},
+{"start_year": 2016, "end_year": 2024, "company": "Apex Quants", "description": "Overlapping role developing proprietary network stacks."}
+],
+"projects": [{"start_year": 2019, "end_year": 2021, "description": "Custom allocator for lock-free memory management on NUMA nodes.", "skills": ["C", "Performance Tuning"]}]
+},
+"web_signals": {
+"identity": {"name": "Dmitry Volkov", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Limassol, CY"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I implemented a zero-copy packet processing architecture that reduced end-to-end latency by 15 microseconds for an HFT execution gateway. The primary technical hurdle was eliminating the non-deterministic cache thrashing caused by kernel-to-user space transitions, which I solved by implementing a custom DPDK-based driver and utilizing hardware performance counters to optimize the memory access patterns on multi-core CPU architectures."},
+"timing": {"response_time": 2.2, "idle_time": 0.8},
+"typing": {"typing_speed": 710.2, "keystrokes": 415, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 415}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Nadia Al-Hassan",
+"profession_label": "Urban Heat Island Mitigation Specialist",
+"years_of_experience": 7,
+"skills": ["ENVI-met", "Thermal Remote Sensing", "Python", "Urban Planning"],
+"bio": "Analyzing the impact of cool-roof initiatives and green infrastructure on micro-climates in high-density desert cities.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "American University of Sharjah", "degree": "B.Sc.", "major": "Environmental Engineering", "gpa": 3.8}],
+"certifications": [{"name": "LEED AP", "issuer": "USGBC", "date": "2020-11-15", "skills": ["Sustainable Design"]}],
+"experiences": [
+{"start_year": 2017, "end_year": 2021, "company": "Sharjah Sustainability Lab", "description": "Mapped surface temperature anomalies across three UAE cities."},
+{"start_year": 2021, "end_year": 2024, "company": "ClimateResilient Urbanism", "description": "Senior Consultant for municipality-led heat mitigation plans."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Modeling the cooling effect of vertical gardens in Dubai.", "skills": ["Simulation"]}]
+},
+"web_signals": {
+"identity": {"name": "Nadia Al-Hassan", "linked_profiles": ["linkedin.com/in/nalhassan-climate"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Dubai, UAE"},
+"posts": [{"platform": "LinkedIn", "content": "Albedo values of urban pavement are more critical than we think for night-time cooling.", "likes": 245}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 680}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Validating the micro-climate models against actual street-level sensors was tough because the humidity variations around fountain installations were creating huge local offsets. I had to develop a weighted calibration script to account for the evaporative cooling influence on the sensor readings."},
+"timing": {"response_time": 205.8, "idle_time": 14.1},
+"typing": {"typing_speed": 48.5, "keystrokes": 284, "backspace_count": 12},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Aris Chen",
+"profession_label": "High-Frequency Signal Integrity Engineer",
+"years_of_experience": 8,
+"skills": ["SerDes", "Ansys HFSS", "224G Architecture", "Python"],
+"bio": "Specialist in designing ultra-high-speed signal paths for next-generation data centers and AI accelerators, focusing on crosstalk mitigation and loss reduction.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "National Taiwan University", "degree": "B.Sc.", "major": "Electrical Engineering", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2016, "end_year": 2021, "company": "NanoConnect Tech", "description": "Designed high-speed backplane connectors for server clusters."},
+{"start_year": 2019, "end_year": 2024, "company": "SpeedLink Systems", "description": "Overlapping role leading the signal integrity group."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "Characterizing dielectric losses at frequencies exceeding 100GHz.", "skills": ["MATLAB", "EM Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Aris Chen", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Taipei, TW"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a novel simulation methodology that utilized machine learning to optimize the via-stub layouts for 224G SerDes channels, resulting in a 4dB reduction in insertion loss. The primary hurdle was the non-linear relationship between the parasitic capacitance of the copper pads and the signal-to-noise ratio at high frequencies, which I resolved by implementing a full-wave electromagnetic solver integrated with a Bayesian optimization loop."},
+"timing": {"response_time": 2.4, "idle_time": 0.8},
+"typing": {"typing_speed": 640.2, "keystrokes": 432, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 432}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Sofia Moreno",
+"profession_label": "Archaeological Remote Sensing Specialist",
+"years_of_experience": 11,
+"skills": ["Ground Penetrating Radar", "Magnetometry", "ArcGIS", "Photogrammetry"],
+"bio": "Using non-invasive geophysical techniques to map buried pre-Columbian urban centers in Mesoamerica without the need for excavation.",
+"education": [
+{"start_year": 2009, "end_year": 2013, "school": "UNAM Mexico", "degree": "B.A.", "major": "Archaeology", "gpa": 3.7},
+{"start_year": 2013, "end_year": 2018, "school": "University of Pennsylvania", "degree": "Ph.D.", "major": "Anthropology", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2021, "company": "HeritageMapping Solutions", "description": "Led GPR surveys for two major site preservation projects."},
+{"start_year": 2021, "end_year": 2024, "company": "MesoData Institute", "description": "Senior Researcher specializing in aerial LiDAR data fusion."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Deep-learning based detection of chultuns from LiDAR DEMs.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Sofia Moreno", "linked_profiles": ["linkedin.com/in/smoreno-arch"]},
+"profile_metadata": {"last_updated": "2024-01-15", "location": "Merida, MX"},
+"posts": [{"platform": "Twitter", "content": "The soil moisture from last week's rain is giving us incredible contrast on the GPR today.", "likes": 412}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1340}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "The high clay content in the local soil was attenuating the GPR signal, making it impossible to see structures deeper than 1.5 meters. I had to combine the data with a high-resolution magnetometry survey and use a custom frequency-domain filter to pull the signal out of the noise floor."},
+"timing": {"response_time": 220.4, "idle_time": 15.6},
+"typing": {"typing_speed": 43.1, "keystrokes": 315, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Erik Lindgren",
+"profession_label": "Quantum Computing Software Lead",
+"years_of_experience": 9,
+"skills": ["Qiskit", "Quantum Error Correction", "C++", "Linear Algebra"],
+"bio": "Building the software stack for fault-tolerant quantum computers, focusing on noise-resilient gate synthesis and hardware-agnostic transpilation.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "KTH Royal Institute of Technology", "degree": "B.Sc.", "major": "Physics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2017, "end_year": 2022, "company": "QuantumFlow Inc", "description": "Developed compilers for superconducting qubit architectures."},
+{"start_year": 2020, "end_year": 2024, "company": "SuperPosition Labs", "description": "Overlapping role leading the error-correction group."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Simulating surface codes on 100+ logical qubits.", "skills": ["Python", "HPC"]}]
+},
+"web_signals": {
+"identity": {"name": "Erik Lindgren", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Stockholm, SE"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a highly optimized transpilation pipeline that reduced the gate count for a VQE algorithm by 60% while maintaining the fidelity of the quantum state. The primary hurdle was the non-local mapping of qubits to the physical hardware topology, which I resolved by implementing a custom swap-aware routing algorithm and utilizing machine learning to predict the optimal gate sequencing for noise mitigation."},
+"timing": {"response_time": 2.1, "idle_time": 1.1},
+"typing": {"typing_speed": 620.5, "keystrokes": 390, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 390}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Ananya Kulkarni",
+"profession_label": "Textile Chemical Engineer",
+"years_of_experience": 14,
+"skills": ["Polymer Science", "Sustainable Dyes", "LCA Modeling", "Process Scale-up"],
+"bio": "Expert in developing bio-based synthetic fibers and low-water dyeing processes for the circular fashion industry.",
+"education": [
+{"start_year": 2006, "end_year": 2010, "school": "IIT Delhi", "degree": "B.Tech", "major": "Textile Engineering", "gpa": 3.7},
+{"start_year": 2010, "end_year": 2015, "school": "North Carolina State University", "degree": "Ph.D.", "major": "Fiber & Polymer Science", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2015, "end_year": 2019, "company": "BioFiber Materials", "description": "Led the development of a recycled-nylon-6 commercial line."},
+{"start_year": 2019, "end_year": 2024, "company": "PureDye Innovations", "description": "Principal Engineer for waterless CO2-dyeing technology."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Mycelium-based leather alternative feasibility study.", "skills": ["Biotech"]}]
+},
+"web_signals": {
+"identity": {"name": "Ananya Kulkarni", "linked_profiles": ["linkedin.com/in/akulkarni-textile"]},
+"profile_metadata": {"last_updated": "2024-01-20", "location": "Raleigh, NC"},
+"posts": [{"platform": "LinkedIn", "content": "Biodegradability is great, but we still need to solve the microplastic shedding issue during washing.", "likes": 312}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 840}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Achieving consistent color fastness on a bio-polyester fiber without using toxic mordants was extremely challenging. I had to experiment with different natural tannin combinations and high-pressure steam settings for months to get the wash-stability required for apparel standards."},
+"timing": {"response_time": 198.5, "idle_time": 11.2},
+"typing": {"typing_speed": 51.4, "keystrokes": 288, "backspace_count": 11},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Jackson Thorne-Grey",
+"profession_label": "Senior Deep Learning Performance Engineer",
+"years_of_experience": 7,
+"skills": ["Triton", "CUDA", "PyTorch Internals", "FlashAttention"],
+"bio": "Squeezing every drop of performance out of large-scale AI models by developing custom GPU kernels and optimizing the distributed training stack.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "Georgia Institute of Technology", "degree": "B.Sc.", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2022, "company": "ComputeLabs AI", "description": "Optimized the training of 100B+ parameter models."},
+{"start_year": 2021, "end_year": 2024, "company": "ParallelX Quants", "description": "Overlapping role developing specialized attention kernels."}
+],
+"projects": [{"start_year": 2022, "end_year": 2024, "description": "High-throughput inference engine for vision transformers.", "skills": ["C++", "CUDA"]}]
+},
+"web_signals": {
+"identity": {"name": "Jackson Thorne-Grey", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Atlanta, GA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-architected a distributed training pipeline that achieved a 4x increase in throughput for a multi-modal transformer model by implementing a custom Triton-based FlashAttention kernel. The major technical hurdle was managing the memory bandwidth bottlenecks during the backward pass of the training loop, which I resolved by implementing a sophisticated tiling strategy and optimizing the shared memory access patterns across the GPU hardware architecture."},
+"timing": {"response_time": 2.5, "idle_time": 0.9},
+"typing": {"typing_speed": 790.0, "keystrokes": 420, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 420}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Samuel Nkosi",
+"profession_label": "TBM Automation Lead",
+"years_of_experience": 13,
+"skills": ["PLC Programming", "Hydraulic Control", "IoT Sensors", "SCADA"],
+"bio": "Managing the automation and real-time telemetry systems for high-diameter Tunnel Boring Machines in complex urban environments.",
+"education": [{"start_year": 2007, "end_year": 2011, "school": "University of Pretoria", "degree": "B.Eng.", "major": "Mechatronics", "gpa": 3.6}],
+"certifications": [],
+"experiences": [
+{"start_year": 2011, "end_year": 2018, "company": "Global Tunneling Services", "description": "Field engineer for TBM deployments in London and Paris."},
+{"start_year": 2018, "end_year": 2024, "company": "UrbanBore Tech", "description": "Senior Automation Engineer designing the next-gen TBM control cabin."}
+],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Automated cutterhead wear prediction using acoustic emission.", "skills": ["Python", "Sensors"]}]
+},
+"web_signals": {
+"identity": {"name": "Samuel Nkosi", "linked_profiles": ["linkedin.com/in/snkosi-tbm"]},
+"profile_metadata": {"last_updated": "2024-01-10", "location": "Johannesburg, ZA"},
+"posts": [{"platform": "LinkedIn", "content": "Real-time ground pressure compensation is the key to avoiding surface settlement in dense cities.", "likes": 156}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 420}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We were getting inconsistent feedback from the hydraulic advance cylinders due to signal noise in the long umbilical cable. I had to implement a local signal processing unit on the TBM itself to filter the sensor data before it was sent back to the main control PLC, which greatly improved the steering accuracy."},
+"timing": {"response_time": 212.5, "idle_time": 14.8},
+"typing": {"typing_speed": 46.8, "keystrokes": 305, "backspace_count": 15},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Elena Vance-Ross",
+"profession_label": "Senior Cyber-Physical Security Researcher",
+"years_of_experience": 10,
+"skills": ["PLC Exploitation", "Firmware Reverse Engineering", "Modbus", "Assembly"],
+"bio": "Protecting critical infrastructure by identifying zero-day vulnerabilities in industrial control systems and developing robust defensive frameworks for smart grids.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "University of Maryland", "degree": "B.Sc.", "major": "Cybersecurity", "gpa": 3.9}],
+"certifications": [{"name": "GICSP", "issuer": "GIAC", "date": "2018-05-15", "skills": ["Industrial Security"]}],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "GridShield Labs", "description": "Conducted security audits for utility-scale solar farms."},
+{"start_year": 2017, "end_year": 2024, "company": "CyberIndustrial Defense", "description": "Overlapping role leading the ICS red-team group."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Custom honeypot for detecting lateral movement in industrial networks.", "skills": ["C", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Elena Vance-Ross", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Rockville, MD"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I successfully identified and mitigated a critical vulnerability in a widely used PLC firmware that allowed for unauthenticated remote code execution via a buffer overflow in the Modbus protocol handler. The primary technical hurdle was reverse-engineering the proprietary binary format to understand the memory mapping of the real-time operating system and developing a patch that could be deployed without interrupting the safety-critical processes on the factory floor."},
+"timing": {"response_time": 2.2, "idle_time": 0.8},
+"typing": {"typing_speed": 680.2, "keystrokes": 445, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 445}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Liam Gallagher",
+"profession_label": "Marine Geomorphologist",
+"years_of_experience": 11,
+"skills": ["Multibeam Sonar", "Python", "Coastal Erosion Modeling", "ArcGIS"],
+"bio": "Specializing in high-resolution bathymetric mapping and the analysis of sediment transport dynamics in vulnerable estuarine environments.",
+"education": [
+{"start_year": 2009, "end_year": 2013, "school": "University of Southampton", "degree": "B.Sc.", "major": "Oceanography", "gpa": 3.8},
+{"start_year": 2013, "end_year": 2018, "school": "University of Western Australia", "degree": "Ph.D.", "major": "Marine Science", "gpa": 3.9}
+],
+"certifications": [],
+"experiences": [
+{"start_year": 2018, "end_year": 2021, "company": "BluePath Marine", "description": "Lead scientist for offshore cable route surveys."},
+{"start_year": 2021, "end_year": 2024, "company": "CoastalResilience Lab", "description": "Senior Researcher modeling sea-level rise impact on sandbars."}
+],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Automated ripple-mark detection from side-scan sonar.", "skills": ["Machine Learning"]}]
+},
+"web_signals": {
+"identity": {"name": "Liam Gallagher", "linked_profiles": ["linkedin.com/in/lgallagher-marine"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Perth, AU"},
+"posts": [{"platform": "LinkedIn", "content": "The changes in bedform migration after the last storm surge are remarkable.", "likes": 210}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 560}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Correcting for the vessel's heave and pitch in extremely choppy shallow water was making our bathymetry data look like a sawtooth pattern. I had to post-process the IMU data and the tide-gauge records manually for weeks to get a clean enough surface for the erosion model."},
+"timing": {"response_time": 204.6, "idle_time": 13.5},
+"typing": {"typing_speed": 47.8, "keystrokes": 295, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Sofia Thorne-Vance",
+"profession_label": "Senior Distributed Consensus Architect",
+"years_of_experience": 10,
+"skills": ["Paxos/Raft", "Rust", "Formal Methods", "TLA+"],
+"bio": "Pioneering the next generation of fault-tolerant systems by designing provably correct consensus protocols and high-throughput distributed databases.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "MIT", "degree": "B.Sc.", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [
+{"start_year": 2014, "end_year": 2019, "company": "Vantage Distributed", "description": "Architected the storage engine for a top-tier cloud database."},
+{"start_year": 2017, "end_year": 2024, "company": "ConsensusCore Labs", "description": "Overlapping role leading the formal verification group."}
+],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Formal verification of a sharded Paxos implementation.", "skills": ["TLA+", "Rust"]}]
+},
+"web_signals": {
+"identity": {"name": "Sofia Thorne-Vance", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Cambridge, MA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a high-throughput, sharded consensus protocol that achieved a 5x improvement in transaction commit latency for a globally distributed state machine. The primary hurdle was ensuring linearizability across shard boundaries during network partitions, which I resolved by implementing a custom multi-level locking scheme and utilizing formal verification with TLA+ to prove the safety properties of the underlying protocol under adversarial conditions."},
+"timing": {"response_time": 1.9, "idle_time": 0.8},
+"typing": {"typing_speed": 820.0, "keystrokes": 412, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 412}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Aris Thorne-Mistry",
+"profession_label": "High-Altitude Mycology Researcher",
+"years_of_experience": 11,
+"skills": ["Metagenomics", "R", "Alpine Ecology", "GIS"],
+"bio": "Specializing in the fungal-root symbioses of Himalayan flora and the impact of retreating glaciers on soil microbiota.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "University of Colorado Boulder", "degree": "B.Sc.", "major": "Ecology", "gpa": 3.85}, {"start_year": 2013, "end_year": 2018, "school": "ETH Zurich", "degree": "Ph.D.", "major": "Microbiology", "gpa": 3.92}],
+"certifications": [{"name": "Wilderness First Responder", "issuer": "NOLS", "date": "2021-05-10", "skills": ["Emergency Medicine"]}],
+"experiences": [{"start_year": 2018, "end_year": 2021, "company": "Global Alpine Institute", "description": "Field lead for three expeditions mapping soil health across the Karakoram range."}, {"start_year": 2021, "end_year": 2024, "company": "TerraBio Lab", "description": "Senior Researcher developing DNA barcoding pipelines for soil fungi."}],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Comparative study of fungal diversity in permafrost core samples.", "skills": ["Bioinformatics"]}]
+},
+"web_signals": {
+"identity": {"name": "Aris Thorne-Mistry", "linked_profiles": ["researchgate.net/profile/Aris_TM"]},
+"profile_metadata": {"last_updated": "2024-01-20", "location": "Zurich, CH"},
+"posts": [{"platform": "LinkedIn", "content": "Just analyzed the 2023 glacier runoff data. The microbial shift is alarming.", "likes": 312}],
+"contributions": {"commits": [{"repo": "fungi-meta-pipeline", "timestamp": "2023-11-15"}]},
+"engagement": {"total_likes": 1240}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Sequencing DNA in the field at 5,000 meters resulted in constant Nanopore errors due to temperature fluctuations. I had to build a custom insulated thermal housing to maintain consistent flow-cell stability during the data acquisition runs."},
+"timing": {"response_time": 162.4, "idle_time": 14.5},
+"typing": {"typing_speed": 48.2, "keystrokes": 298, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Marcus Vane",
+"profession_label": "Senior Deep Learning Infrastructure Lead",
+"years_of_experience": 8,
+"skills": ["CUDA", "Triton", "Kubernetes", "InfiniBand"],
+"bio": "Expert in scaling multi-thousand GPU clusters for foundational model pre-training and collective communication optimization.",
+"education": [{"start_year": 2016, "end_year": 2020, "school": "Stanford University", "degree": "B.Sc.", "major": "Computer Science", "gpa": 4.0}],
+"certifications": [],
+"experiences": [{"start_year": 2018, "end_year": 2024, "company": "ComputeScale AI", "description": "Lead architect for GPU orchestration and low-latency interconnects."}, {"start_year": 2020, "end_year": 2024, "company": "NerveSystems Labs", "description": "Overlapping role leading the kernel optimization group for transformer training."}],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Custom CUDA-accelerated collective communication library.", "skills": ["C++", "CUDA"]}]
+},
+"web_signals": {
+"identity": {"name": "Marcus Vane", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Palo Alto, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I pioneered a zero-copy collective communication library that reduced InfiniBand congestion by 40% during large-scale model pre-training. The hurdle was managing non-deterministic packet loss across heterogeneous network topologies, which I solved by implementing a custom congestion-aware routing algorithm at the kernel level."},
+"timing": {"response_time": 3.2, "idle_time": 1.1},
+"typing": {"typing_speed": 640.5, "keystrokes": 348, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 348}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Elowen Vance",
+"profession_label": "Subsea Pipeline Integrity Inspector",
+"years_of_experience": 13,
+"skills": ["ROV Operations", "NDT Testing", "Corrosion Modeling", "GIS"],
+"bio": "Specializing in cathodic protection systems and deepwater asset life extension for offshore renewable energy platforms.",
+"education": [{"start_year": 2007, "end_year": 2011, "school": "University of Aberdeen", "degree": "B.Eng.", "major": "Mechanical Engineering", "gpa": 3.7}],
+"certifications": [{"name": "CSWIP 3.1U", "issuer": "TWI", "date": "2015-08-20", "skills": ["Underwater Inspection"]}],
+"experiences": [{"start_year": 2011, "end_year": 2018, "company": "DeepScan Offshore", "description": "Field Inspector for oil and gas pipelines in the North Sea."}, {"start_year": 2018, "end_year": 2024, "company": "NorthSea Energy Partners", "description": "Senior Integrity Engineer for offshore wind substation foundations."}],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Developing autonomous ROV algorithms for grout inspection.", "skills": ["Automation"]}]
+},
+"web_signals": {
+"identity": {"name": "Elowen Vance", "linked_profiles": ["linkedin.com/in/evance-subsea"]},
+"profile_metadata": {"last_updated": "2024-02-12", "location": "Aberdeen, UK"},
+"posts": [{"platform": "LinkedIn", "content": "Just completed a 30-day survey of the Brent field foundations. Marine growth is surprisingly dense this year.", "likes": 182}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 670}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Detecting fine-line stress cracking under heavy calcareous deposits was almost impossible with standard sonar. We had to use an eddy current probe mounted on a customized ROV arm to get accurate wall thickness readings without removing the protective coating."},
+"timing": {"response_time": 194.2, "idle_time": 12.8},
+"typing": {"typing_speed": 52.4, "keystrokes": 312, "backspace_count": 11},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dr. Julian Thorne",
+"profession_label": "Senior Quantum Cryptography Lead",
+"years_of_experience": 10,
+"skills": ["Qiskit", "Post-Quantum Cryptography", "C++", "Number Theory"],
+"bio": "Leading research into lattice-based signatures and multi-party quantum computation protocols for secure financial systems.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "ETH Zurich", "degree": "Ph.D.", "major": "Physics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [{"start_year": 2018, "end_year": 2024, "company": "QuantumSec Labs", "description": "Developing NIST-standard algorithms for quantum-resilient encryption."}, {"start_year": 2016, "end_year": 2022, "company": "SwissCyber Defense", "description": "Overlapping role leading the hardware-security group for high-performance computing clusters."}],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Lattice-based encryption for mobile edge devices.", "skills": ["Cryptography"]}]
+},
+"web_signals": {
+"identity": {"name": "Julian Thorne", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Zurich, CH"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a novel zero-knowledge proof system that allowed for the private verification of 50,000 transactions per second on a decentralized network. The major hurdle was optimizing the arithmetic circuits for the recursive aggregation of proofs across distributed quantum nodes."},
+"timing": {"response_time": 2.8, "idle_time": 1.2},
+"typing": {"typing_speed": 780.0, "keystrokes": 395, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 395}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Fatima Zahra",
+"profession_label": "Renewable Desalination Consultant",
+"years_of_experience": 9,
+"skills": ["RO Modeling", "Python", "Solar PV Design", "LCA"],
+"bio": "Optimizing the energy-water nexus by designing off-grid desalination plants powered by concentrated solar and battery storage in arid regions.",
+"education": [{"start_year": 2011, "end_year": 2015, "school": "American University of Beirut", "degree": "B.Sc.", "major": "Mechanical Engineering", "gpa": 3.82}],
+"certifications": [],
+"experiences": [{"start_year": 2015, "end_year": 2019, "company": "Levant Water Systems", "description": "Commissioning engineer for hybrid solar RO plants in Jordan."}, {"start_year": 2019, "end_year": 2024, "company": "Gulf Sustainability Partners", "description": "Senior Consultant for municipality-scale brine management strategies."}],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Dynamic energy recovery systems for fluctuating solar inputs.", "skills": ["Simulation"]}]
+},
+"web_signals": {
+"identity": {"name": "Fatima Zahra", "linked_profiles": ["linkedin.com/in/fzahra-water"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Dubai, UAE"},
+"posts": [{"platform": "LinkedIn", "content": "Variable-speed pumping in RO is the key to 100% solar desalination.", "likes": 412}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1500}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Managing the membrane fouling rates during seasonal dust storm events was impossible with standard timers. I had to implement a real-time feed-turbidity sensor loop that adjusted the anti-scalant dosage and pump pressure on the fly."},
+"timing": {"response_time": 182.5, "idle_time": 11.2},
+"typing": {"typing_speed": 51.4, "keystrokes": 288, "backspace_count": 15},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Tobias Vogel",
+"profession_label": "Lead Infrastructure Architect",
+"years_of_experience": 11,
+"skills": ["Kubernetes", "Service Mesh", "Terraform", "Go"],
+"bio": "Scaling global cloud-native ecosystems to millions of requests per second through automated traffic engineering and self-healing systems.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "TU Munich", "degree": "B.Sc.", "major": "Computer Science", "gpa": 3.9}],
+"certifications": [{"name": "CKA", "issuer": "CNCF", "date": "2019-04-15", "skills": ["Kubernetes"]}],
+"experiences": [{"start_year": 2013, "end_year": 2024, "company": "GlobalCloud Labs", "description": "Managed multi-region K8s clusters and ingress traffic."}, {"start_year": 2018, "end_year": 2024, "company": "Apex Platform Corp", "description": "Overlapping role leading the service-mesh architecture group."}],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Custom Istio control plane for multi-tenant isolation.", "skills": ["Go", "Envoy"]}]
+},
+"web_signals": {
+"identity": {"name": "Tobias Vogel", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Munich, DE"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-architected a legacy monolith into a globally distributed microservices mesh that reduced tail latency by 450ms. The challenge was implementing a custom sidecar proxy that could handle dynamic rate limiting at the kernel level via eBPF."},
+"timing": {"response_time": 2.4, "idle_time": 1.2},
+"typing": {"typing_speed": 820.5, "keystrokes": 320, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 320}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Dr. Kenji Tanaka",
+"profession_label": "Autonomous Vehicle Perception Engineer",
+"years_of_experience": 6,
+"skills": ["LiDAR Fusion", "PyTorch", "CUDA", "C++"],
+"bio": "Specialist in long-range object detection for heavy-duty autonomous vehicles operating in adverse weather and highway environments.",
+"education": [{"start_year": 2014, "end_year": 2018, "school": "University of Tokyo", "degree": "B.Eng.", "major": "Robotics", "gpa": 3.8}],
+"certifications": [],
+"experiences": [{"start_year": 2018, "end_year": 2021, "company": "RoadVision AI", "description": "Implemented real-time obstacle detection for freeway navigation."}, {"start_year": 2021, "end_year": 2024, "company": "DriveFlow Autonomy", "description": "Senior Perception Engineer focusing on sensor fusion of LiDAR and Radar."}],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Synthetic data generation for rare pedestrian edge cases.", "skills": ["GANs", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Kenji Tanaka", "linked_profiles": ["github.com/ktanaka-robotics"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Tokyo, JP"},
+"posts": [{"platform": "LinkedIn", "content": "Long-range LiDAR calibration is the biggest hurdle for highway-speed autonomy.", "likes": 312}],
+"contributions": {"commits": [{"repo": "perception-eval-tool", "timestamp": "2024-01-20"}]},
+"engagement": {"total_likes": 1200}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Dealing with the spray from semi-truck wheels in heavy rain was causing our LiDAR to register 'ghost' obstacles. I had to develop a temporal filtering heuristic based on point-cloud density to differentiate between road spray and actual vehicles."},
+"timing": {"response_time": 210.5, "idle_time": 11.8},
+"typing": {"typing_speed": 49.2, "keystrokes": 284, "backspace_count": 18},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Sarah Chen",
+"profession_label": "Senior VLSI Design Engineer",
+"years_of_experience": 10,
+"skills": ["Verilog", "STA", "Synopsys Design Compiler", "5nm Process"],
+"bio": "Specialist in ultra-low power physical design and timing closure for next-generation mobile chipsets and high-performance compute nodes.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "University of Waterloo", "degree": "B.Sc.", "major": "Electrical Engineering", "gpa": 4.0}],
+"certifications": [],
+"experiences": [{"start_year": 2014, "end_year": 2024, "company": "Intel Foundry", "description": "Led physical design for three core processors."}, {"start_year": 2018, "end_year": 2024, "company": "Apple Silicon", "description": "Overlapping role optimizing power-grid distribution for M-series chips."}],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Automated timing closure pipeline using reinforcement learning.", "skills": ["Python", "EDA"]}]
+},
+"web_signals": {
+"identity": {"name": "Sarah Chen", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Cupertino, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-architected the clock-tree distribution for a 5nm mobile SoC, achieving a 20% reduction in total power consumption. The major hurdle was mitigating the impact of dynamic IR drop on critical path delays during peak load frequencies."},
+"timing": {"response_time": 2.2, "idle_time": 1.1},
+"typing": {"typing_speed": 620.0, "keystrokes": 315, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 315}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Beatriz Hernandez",
+"profession_label": "Geothermal Energy Geologist",
+"years_of_experience": 11,
+"skills": ["Reservoir Modeling", "Seismic Interpretation", "Petrel", "GIS"],
+"bio": "Identifying and characterizing geothermal resources for sustainable power generation in Central America and the Pacific Rim.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "UNAM Mexico", "degree": "B.Sc.", "major": "Geology", "gpa": 3.75}],
+"certifications": [],
+"experiences": [{"start_year": 2013, "end_year": 2018, "company": "GeoThermal MX", "description": "Field geologist for high-enthalpy resource exploration."}, {"start_year": 2018, "end_year": 2024, "company": "Renewable Earth Systems", "description": "Senior Reservoir Engineer modeling thermal production and recharge rates."}],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Induced seismicity monitoring for enhanced geothermal systems.", "skills": ["Seismology"]}]
+},
+"web_signals": {
+"identity": {"name": "Beatriz Hernandez", "linked_profiles": ["linkedin.com/in/bhernandez-geo"]},
+"profile_metadata": {"last_updated": "2024-01-12", "location": "San Salvador, SV"},
+"posts": [{"platform": "LinkedIn", "content": "The potential for supercritical steam in this region is immense if we can solve the well-bore scaling.", "likes": 165}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 530}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We encountered massive fluid losses during a deep exploratory well that threatened to stall the whole project. I had to integrate real-time drilling data with our structural model to find a new casing point that would seal off the fault zone."},
+"timing": {"response_time": 178.4, "idle_time": 14.1},
+"typing": {"typing_speed": 46.8, "keystrokes": 305, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Marcus Thorne",
+"profession_label": "Senior Quantitative Strategist",
+"years_of_experience": 10,
+"skills": ["KDB+/Q", "Machine Learning", "Bayesian Statistics", "C++"],
+"bio": "Expert in developing systematic alpha-generating strategies and predictive order flow models for global macro markets.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "Bocconi University", "degree": "M.Sc.", "major": "Finance", "gpa": 4.0}],
+"certifications": [],
+"experiences": [{"start_year": 2014, "end_year": 2024, "company": "AlphaStream Hedge Fund", "description": "Backtested 500+ statistical arbitrage strategies."}, {"start_year": 2017, "end_year": 2022, "company": "Global Macro Quants", "description": "Overlapping role managing a cross-asset portfolio with predictive hedging."}],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Reinforcement learning for dynamic position sizing.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Marcus Thorne", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Milan, IT"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I implemented a high-throughput signal processing pipeline using KDB+/Q that reduced data latency by 90% for our high-frequency trading desk. The hurdle was managing memory fragmentation associated with large-scale vector operations during volatility bursts."},
+"timing": {"response_time": 3.4, "idle_time": 1.1},
+"typing": {"typing_speed": 710.0, "keystrokes": 332, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 332}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Liam O'Connor",
+"profession_label": "Geotechnical Earthquake Engineer",
+"years_of_experience": 10,
+"skills": ["PLAXIS", "Seismic Hazard Analysis", "MATLAB", "Finite Element Method"],
+"bio": "Expert in soil-structure interaction and liquefaction mitigation for critical infrastructure in highly active seismic zones.",
+"education": [{"start_year": 2010, "end_year": 2014, "school": "University of Canterbury", "degree": "B.E.", "major": "Civil Engineering", "gpa": 3.8}],
+"certifications": [{"name": "CPEng", "issuer": "Engineering New Zealand", "date": "2019-04-12", "skills": ["Seismic Design"]}],
+"experiences": [{"start_year": 2014, "end_year": 2019, "company": "QuakeTech Engineering", "description": "Designed foundation systems for high-rise buildings in seismic zones."}, {"start_year": 2019, "end_year": 2024, "company": "Global GeoConsultants", "description": "Lead engineer for bridge abutment seismic retrofits and soil stabilization projects."}],
+"projects": [{"start_year": 2021, "end_year": 2022, "description": "Developing site-specific response spectra for reclaimed land projects.", "skills": ["Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Liam O'Connor", "linked_profiles": ["linkedin.com/in/loconnor-geo"]},
+"profile_metadata": {"last_updated": "2023-11-15", "location": "Christchurch, NZ"},
+"posts": [{"platform": "LinkedIn", "content": "Recent data from the Seddon events shows interesting trends in deep soil amplification.", "likes": 88}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 420}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In a project near Wellington, the variable silt content made liquefaction triggering analysis very inconsistent between CPT and SPT methods. I had to lead a site-specific cyclic triaxial testing program to calibrate our FEA model."},
+"timing": {"response_time": 195.4, "idle_time": 12.8},
+"typing": {"typing_speed": 42.1, "keystrokes": 294, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dr. Sarah Miller",
+"profession_label": "Senior Bioinformatics Scientist",
+"years_of_experience": 13,
+"skills": ["Nextflow", "Next-Gen Sequencing", "R", "AWS Batch"],
+"bio": "Expert in designing automated pipelines for large-scale population genomic studies and variant calling for rare genetic disorders.",
+"education": [{"start_year": 2007, "end_year": 2011, "school": "Johns Hopkins University", "degree": "B.Sc.", "major": "Molecular Biology", "gpa": 3.9}],
+"certifications": [{"name": "AWS Solutions Architect", "issuer": "Amazon", "date": "2021-06-10", "skills": ["Cloud"]}],
+"experiences": [{"start_year": 2011, "end_year": 2018, "company": "Genomic Health", "description": "Processed 20,000+ patient samples for oncology studies."}, {"start_year": 2016, "end_year": 2024, "company": "BioStream Research", "description": "Overlapping role leading the pipeline automation and cloud architecture group."}],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Serverless pipeline for rapid pathogen sequencing in clinical trials.", "skills": ["Nextflow", "Docker"]}]
+},
+"web_signals": {
+"identity": {"name": "Sarah Miller", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-02-05", "location": "Boston, MA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-architected the variant calling pipeline to utilize distributed spot instances, reducing compute costs by 80%. The hurdle was managing data locality and I/O bottlenecks during alignment, which I resolved with a localized sharding strategy."},
+"timing": {"response_time": 2.8, "idle_time": 1.1},
+"typing": {"typing_speed": 620.0, "keystrokes": 345, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 345}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Claire Beaumont",
+"profession_label": "Senior Hydrological Modeler",
+"years_of_experience": 14,
+"skills": ["MIKE Urban", "HEC-RAS", "QGIS", "Statistical Hydrology"],
+"bio": "Designing flood mitigation strategies and urban drainage systems for resilient coastal cities in Northern France and the Netherlands.",
+"education": [{"start_year": 2006, "end_year": 2010, "school": "Université Grenoble Alpes", "degree": "B.Sc.", "major": "Earth Sciences", "gpa": 3.8}],
+"certifications": [],
+"experiences": [{"start_year": 2010, "end_year": 2018, "company": "EuroWater Consultants", "description": "Lead modeler for flood risk mapping in Northern France."}, {"start_year": 2018, "end_year": 2024, "company": "AquaResilient Engineering", "description": "Managing the urban climate adaptation team and designing nature-based storm surge protection."}],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "Nature-based solutions for storm surge protection in Marseille.", "skills": ["GIS", "Modeling"]}]
+},
+"web_signals": {
+"identity": {"name": "Claire Beaumont", "linked_profiles": ["linkedin.com/in/cbeaumont-water"]},
+"profile_metadata": {"last_updated": "2024-01-05", "location": "Lyon, FR"},
+"posts": [{"platform": "Twitter", "content": "New data shows urban heat islands significantly affect local rainfall intensity.", "likes": 55}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 320}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Calibrating a 2D hydraulic model for a city with very old, undocumented drainage networks was incredibly frustrating. I had to use historical flood marks and community-sourced photos to back-calculate effective pipe capacities."},
+"timing": {"response_time": 168.9, "idle_time": 13.5},
+"typing": {"typing_speed": 44.5, "keystrokes": 305, "backspace_count": 10},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Dmitry Ivanov",
+"profession_label": "Advanced Malware Analyst",
+"years_of_experience": 12,
+"skills": ["IDA Pro", "GDB", "Kernel Exploit Dev", "Assembly"],
+"bio": "Deep-dive expert in analyzing advanced persistent threats and developing zero-day exploit mitigations for enterprise security vendors.",
+"education": [{"start_year": 2008, "end_year": 2012, "school": "Moscow State University", "degree": "B.Sc.", "major": "Mathematics", "gpa": 4.0}],
+"certifications": [{"name": "GREM", "issuer": "GIAC", "date": "2016-12-05", "skills": ["Reverse Engineering"]}],
+"experiences": [{"start_year": 2012, "end_year": 2024, "company": "Kaspersky Lab", "description": "Lead researcher for APT analysis group."}, {"start_year": 2017, "end_year": 2022, "company": "CyberSentinel Inc", "description": "Overlapping role leading red team operations and vulnerability research."}],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Custom sandbox for evading advanced anti-VM detection in malware.", "skills": ["C", "Assembly"]}]
+},
+"web_signals": {
+"identity": {"name": "Dmitry Ivanov", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Nicosia, CY"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I reverse-engineered a novel kernel-mode rootkit that utilized hardware-assisted virtualization to hide persistence. The hurdle was bypassing integrity checks on MSR registers, which I achieved by developing a custom hypervisor to monitor execution."},
+"timing": {"response_time": 2.2, "idle_time": 0.8},
+"typing": {"typing_speed": 680.4, "keystrokes": 415, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 415}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Samuel Nkosi",
+"profession_label": "Urban Water Management Specialist",
+"years_of_experience": 14,
+"skills": ["EPANET", "GIS", "Asset Management", "Hydrology"],
+"bio": "Optimizing water distribution networks to reduce non-revenue water and improve reliability in aging urban infrastructures in South Africa.",
+"education": [{"start_year": 2006, "end_year": 2010, "school": "University of the Witwatersrand", "degree": "B.Sc.", "major": "Civil Engineering", "gpa": 3.6}],
+"certifications": [{"name": "Pr.Eng", "issuer": "ECSA", "date": "2016-11-15", "skills": ["Engineering Practice"]}],
+"experiences": [{"start_year": 2010, "end_year": 2018, "company": "Johannesburg Water", "description": "Operations Engineer managing maintenance for three districts."}, {"start_year": 2018, "end_year": 2024, "company": "Zenzele Water Consultants", "description": "Principal Engineer for regional network masterplans and IoT-based leak detection pilot programs."}],
+"projects": [{"start_year": 2020, "end_year": 2022, "description": "IoT-based leak detection pilot program.", "skills": ["Sensors", "Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Samuel Nkosi", "linked_profiles": ["linkedin.com/in/snkosi-water"]},
+"profile_metadata": {"last_updated": "2024-01-05", "location": "Johannesburg, ZA"},
+"posts": [{"platform": "LinkedIn", "content": "Pressure management is often the most cost-effective way to reduce pipe bursts.", "likes": 128}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 480}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "In a township expansion project, the existing paper records for the water mains were completely inaccurate. We had to spend months using ground-penetrating radar to map the network before we could even start hydraulic modeling."},
+"timing": {"response_time": 205.4, "idle_time": 15.6},
+"typing": {"typing_speed": 45.3, "keystrokes": 275, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Yuki Sato",
+"profession_label": "Deep Learning Research Scientist",
+"years_of_experience": 5,
+"skills": ["GANs", "Diffusion Models", "PyTorch", "CUDA"],
+"bio": "Pushing the boundaries of generative modeling and neural architecture search for high-fidelity image synthesis and video generation.",
+"education": [{"start_year": 2016, "end_year": 2020, "school": "University of Tokyo", "degree": "B.Sc.", "major": "Mathematics", "gpa": 4.0}],
+"certifications": [],
+"experiences": [{"start_year": 2020, "end_year": 2024, "company": "VisionCore AI", "description": "Led the generative media research team."}, {"start_year": 2022, "end_year": 2024, "company": "SynthMedia Labs", "description": "Overlapping role developing proprietary text-to-video models for enterprise clients."}],
+"projects": [{"start_year": 2021, "end_year": 2024, "description": "Large-scale pre-training of latent diffusion models on 5B images.", "skills": ["Python", "HPC"]}]
+},
+"web_signals": {
+"identity": {"name": "Yuki Sato", "linked_profiles": ["github.com/ysato-genai"]},
+"profile_metadata": {"last_updated": "2024-03-05", "location": "Tokyo, JP"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I pioneered a novel training objective for GANs that effectively eliminated mode collapse across diverse datasets. The hurdle was managing gradient stability, which I addressed with localized spectral normalization and custom weight-initialization schemes."},
+"timing": {"response_time": 2.4, "idle_time": 0.7},
+"typing": {"typing_speed": 790.0, "keystrokes": 435, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 435}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Chloe Dupont",
+"profession_label": "Supply Chain Sustainability Lead",
+"years_of_experience": 8,
+"skills": ["LCA Modeling", "Traceability Systems", "Tableau", "SQL"],
+"bio": "Implementing blockchain-based transparency for ethical coffee and cocoa sourcing globally with a focus on East African cooperatives.",
+"education": [{"start_year": 2012, "end_year": 2016, "school": "HEC Paris", "degree": "M.Sc.", "major": "Sustainability", "gpa": 3.8}],
+"certifications": [],
+"experiences": [{"start_year": 2016, "end_year": 2020, "company": "FairTrade Tech", "description": "Developed farmer payment tracking systems in East Africa."}, {"start_year": 2020, "end_year": 2024, "company": "Global Sourcing Group", "description": "Managing scope-3 carbon reporting and automating life-cycle assessments for plastic-alternative packaging."}],
+"projects": [{"start_year": 2021, "end_year": 2023, "description": "Automating life-cycle assessments for plastic-alternative packaging.", "skills": ["Python"]}]
+},
+"web_signals": {
+"identity": {"name": "Chloe Dupont", "linked_profiles": ["linkedin.com/in/cdupont-sust"]},
+"profile_metadata": {"last_updated": "2024-02-15", "location": "Geneva, CH"},
+"posts": [{"platform": "LinkedIn", "content": "Transparency is not just about data, it is about trust at the source level.", "likes": 412}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1150}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "Integrating our traceability app with the bookkeeping habits of 200 different small cooperatives was very difficult. We had to build a light, offline-first sync engine because mobile data coverage was so inconsistent in rural regions."},
+"timing": {"response_time": 188.4, "idle_time": 13.5},
+"typing": {"typing_speed": 49.2, "keystrokes": 320, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Ivan Petrovic",
+"profession_label": "Senior Automotive Embedded Systems",
+"years_of_experience": 11,
+"skills": ["CAN-bus", "AUTOSAR", "Embedded C++", "UDS"],
+"bio": "Expert in designing safety-critical electronic control units and secure communication protocols for autonomous vehicle architectures.",
+"education": [{"start_year": 2009, "end_year": 2013, "school": "University of Belgrade", "degree": "B.Sc.", "major": "Electrical Engineering", "gpa": 3.8}],
+"certifications": [],
+"experiences": [{"start_year": 2013, "end_year": 2024, "company": "BalkanAuto Systems", "description": "Lead developer for steering control software."}, {"start_year": 2017, "end_year": 2022, "company": "Velocity Motors", "description": "Overlapping role leading the vehicle security group and designing secure gateways."}],
+"projects": [{"start_year": 2020, "end_year": 2023, "description": "Secure gateway with hardware-accelerated message authentication.", "skills": ["C", "Security"]}]
+},
+"web_signals": {
+"identity": {"name": "Ivan Petrovic", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Belgrade, RS"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I re-designed the gateway architecture to consolidate 50+ ECU communications into a single deterministic bus. The hurdle was ensuring hard real-time performance for safety messages, which I resolved with custom priority-based arbitration."},
+"timing": {"response_time": 2.8, "idle_time": 1.1},
+"typing": {"typing_speed": 580.4, "keystrokes": 440, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 440}
+}
+]
+},
+{
+"type": "real",
+"user_profile_data": {
+"name": "Aisha Al-Sayed",
+"profession_label": "Satellite Propulsion Engineer",
+"years_of_experience": 7,
+"skills": ["Hall Thrusters", "Plasma Physics", "Python", "CAD"],
+"bio": "Designing high-efficiency electric propulsion systems for small satellites and constellation management for LEO missions.",
+"education": [{"start_year": 2013, "end_year": 2017, "school": "University of Michigan", "degree": "B.Sc.", "major": "Aerospace Engineering", "gpa": 3.9}],
+"certifications": [],
+"experiences": [{"start_year": 2017, "end_year": 2021, "company": "Orbital Dynamics Corp", "description": "Thermal lead for thruster housing redesign."}, {"start_year": 2021, "end_year": 2024, "company": "Zenith Space Systems", "description": "Propulsion architect for deep-space cubesat mission and miniaturized xenon feed systems."}],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Miniaturized xenon feed system for 3U cubesat.", "skills": ["Fluid Dynamics"]}]
+},
+"web_signals": {
+"identity": {"name": "Aisha Al-Sayed", "linked_profiles": ["linkedin.com/in/aalsayed-space"]},
+"profile_metadata": {"last_updated": "2024-02-10", "location": "Ann Arbor, MI"},
+"posts": [{"platform": "Twitter", "content": "Magnetic shielding in these small thrusters is surprisingly tricky to model.", "likes": 312}],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 1240}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "We were seeing accelerated erosion of the thruster's ceramic channel during vacuum tests. I developed a new diagnostic using high-speed imaging to capture plasma oscillation modes, allowing us to tweak the magnetic field topology."},
+"timing": {"response_time": 212.4, "idle_time": 10.8},
+"typing": {"typing_speed": 49.8, "keystrokes": 315, "backspace_count": 14},
+"input_method": {"pasted": false, "paste_length": 0}
+}
+]
+},
+{
+"type": "fake",
+"user_profile_data": {
+"name": "Arjan Van de Berg",
+"profession_label": "Precision Forestry Manager",
+"years_of_experience": 12,
+"skills": ["LiDAR Processing", "Silviculture", "QGIS", "Python"],
+"bio": "Specializing in the use of terrestrial and aerial LiDAR to optimize harvest cycles and assess carbon sequestration in managed forests.",
+"education": [{"start_year": 2008, "end_year": 2017, "school": "Wageningen University", "degree": "Ph.D.", "major": "Forestry", "gpa": 3.9}],
+"certifications": [],
+"experiences": [{"start_year": 2017, "end_year": 2024, "company": "Northern Timber Group", "description": "Developed automated biomass estimation scripts for a 50k-hectare estate."}, {"start_year": 2014, "end_year": 2020, "company": "EcoSilvis Analytics", "description": "Overlapping role leading the remote sensing and regenerative forestry projects."}],
+"projects": [{"start_year": 2022, "end_year": 2023, "description": "Species classification using multi-spectral drone imagery.", "skills": ["Remote Sensing"]}]
+},
+"web_signals": {
+"identity": {"name": "Arjan Van de Berg", "linked_profiles": []},
+"profile_metadata": {"last_updated": "2024-03-01", "location": "Vancouver, CA"},
+"posts": [],
+"contributions": {"commits": []},
+"engagement": {"total_likes": 0}
+},
+"screening_responses": [
+{
+"question_id": "q1",
+"question": "What has been the most significant technical hurdle you've faced?",
+"answer": {"final_answer": "I developed a highly efficient LiDAR processing pipeline that reduced biomass estimation error by 30%. The hurdle was filtering out ground-level vegetation in steep terrain, which I resolved with custom cloth simulation filters and automated point-cloud classification."},
+"timing": {"response_time": 2.2, "idle_time": 0.8},
+"typing": {"typing_speed": 740.5, "keystrokes": 412, "backspace_count": 0},
+"input_method": {"pasted": true, "paste_length": 412}
+}
+]
+}
+
+
+
+]
